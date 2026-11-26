@@ -1,0 +1,201 @@
+{
+  "generatedAt": "2026-11-26T11:21:00.810757+00:00",
+  "platformTitle": "Dhivehi Electoral Atlas",
+  "subtitle": "National Electoral Registry, Geography & Voter Mobility of the Maldives",
+  "privacyGuarantee": "100% of personally identifiable voter information (full names, National ID numbers, exact dates of birth, death dates, and individual house addresses) has been stripped offline prior to aggregation.",
+  "postBallotTalliesAvailable": false,
+  "postBallotNotice": "All source workbooks in the Maldives Atolls archive are pre-election voter registries and residency verification rolls (2007–2008 & April 2011). Post-ballot votes recorded, voter turnout percentages, and candidate/party tally breakdowns do not exist in the source files and are never fabricated.",
+  "summary2011": {
+    "electionLabel": "Election 2011 Voters Registry (10 April 2011)",
+    "sourceWorkbook": "voters.list.10apr.reg.260411.xlsx",
+    "registeredVoters": 46106,
+    "atollsCount": 20,
+    "canonicalIslandsCount": 195,
+    "constituenciesCount": 78,
+    "male": 27169,
+    "female": 18937,
+    "malePct": 58.93,
+    "femalePct": 41.07,
+    "youthCount": 22399,
+    "youthPct": 48.58,
+    "nationalCouncilCount": 878,
+    "householdsCount": 21432,
+    "avgVotersPerHousehold": 2.15,
+    "votingOnHomeIsland": 40035,
+    "votingAwayFromHome": 6071,
+    "homeRetentionPct": 86.83,
+    "awayReRegistrationPct": 13.17,
+    "maleOriginVoters": 6549,
+    "maleOriginPct": 14.2,
+    "maleBallotsHosted": 11563,
+    "maleBallotsHostedPct": 25.08,
+    "maleNetInflowVoters": 5113,
+    "maleSubLocations": {
+      "Malé Proper": 11218,
+      "Hulhumalé": 73,
+      "Villimalé": 272
+    },
+    "islandSizeDistribution": [
+      {
+        "label": "Under 50",
+        "min": 1,
+        "max": 49,
+        "islands": 32,
+        "voters": 815
+      },
+      {
+        "label": "50–99",
+        "min": 50,
+        "max": 99,
+        "islands": 41,
+        "voters": 2975
+      },
+      {
+        "label": "100–249",
+        "min": 100,
+        "max": 249,
+        "islands": 81,
+        "voters": 13206
+      },
+      {
+        "label": "250–499",
+        "min": 250,
+        "max": 499,
+        "islands": 25,
+        "voters": 8484
+      },
+      {
+        "label": "500–999",
+        "min": 500,
+        "max": 999,
+        "islands": 12,
+        "voters": 8474
+      },
+      {
+        "label": "1,000+",
+        "min": 1000,
+        "max": 999999,
+        "islands": 4,
+        "voters": 12152
+      }
+    ],
+    "provinces": [
+      {
+        "code": "UP",
+        "name": "Uthuru (North Province)",
+        "voters": 8059,
+        "sharePct": 17.48,
+        "femalePct": 39.32,
+        "youthPct": 52.74
+      },
+      {
+        "code": "MAUP",
+        "name": "Mathi-Uthuru (Upper North Province)",
+        "voters": 7318,
+        "sharePct": 15.87,
+        "femalePct": 41.24,
+        "youthPct": 50.9
+      },
+      {
+        "code": "MC",
+        "name": "Malé City Administration",
+        "voters": 6497,
+        "sharePct": 14.09,
+        "femalePct": 35.11,
+        "youthPct": 36.66
+      },
+      {
+        "code": "MADP",
+        "name": "Mathi-Dhekunu (Upper South Province)",
+        "voters": 6303,
+        "sharePct": 13.67,
+        "femalePct": 44.99,
+        "youthPct": 51.42
+      },
+      {
+        "code": "AC",
+        "name": "Addu City Administration",
+        "voters": 5206,
+        "sharePct": 11.29,
+        "femalePct": 45.51,
+        "youthPct": 41.07
+      },
+      {
+        "code": "MEDP",
+        "name": "Medhu-Dhekunu (South Central Province)",
+        "voters": 4391,
+        "sharePct": 9.52,
+        "femalePct": 43.29,
+        "youthPct": 51.76
+      },
+      {
+        "code": "MEUP",
+        "name": "Medhu-Uthuru (North Central Province)",
+        "voters": 4216,
+        "sharePct": 9.14,
+        "femalePct": 38.73,
+        "youthPct": 54.86
+      },
+      {
+        "code": "MP",
+        "name": "Medhu (Central Province)",
+        "voters": 2185,
+        "sharePct": 4.74,
+        "femalePct": 40.23,
+        "youthPct": 48.7
+      },
+      {
+        "code": "DP",
+        "name": "Dhekunu / Fuvahmulah",
+        "voters": 1931,
+        "sharePct": 4.19,
+        "femalePct": 44.07,
+        "youthPct": 52.46
+      }
+    ]
+  },
+  "summary2008": {
+    "electionLabel": "2007–2008 National Electoral Roll & Mobility Archive",
+    "islandsCovered": 187,
+    "islandsTotal": 196,
+    "coveragePct": 95.4,
+    "totalUniqueListed": 281334,
+    "livingUniqueListed": 278702,
+    "ageCohorts": {
+      "18-24": 52703,
+      "25-34": 51308,
+      "35-44": 36723,
+      "45-54": 26045,
+      "55-64": 11778,
+      "65+": 16886
+    },
+    "mobility": {
+      "onIsland": 232253,
+      "inMale": 30705,
+      "inResort": 3963,
+      "inOtherIsland": 10398,
+      "abroad": 1383,
+      "offIslandPct": 16.67
+    }
+  },
+  "dataHygieneAudit": {
+    "rawExcelFilesScanned": 215,
+    "rawCanonicalStrings2011": 304,
+    "canonicalIslandsProduced": 196,
+    "potentialDuplicatePersonEntries2011": 8,
+    "deduplicatedMisplacedFolders": [
+      "Seenu/Vaavu/ (5 workbooks identical to Vaavu/, excluded from Seenu)"
+    ],
+    "redundantArchivesIgnored": [
+      "Alifu Dhaalu/Vota Rejistry.zip (duplicates extracted island folders)"
+    ],
+    "unreadableOrEmptyFiles": [
+      "Laamu Atoll/Maabaidhoo.xlsx (Microsoft StrongEncryptionDataSpace password-locked)",
+      "Lhaviyani/FF216100 (corrupted null-header binary fragment)",
+      "Dhafthat Certificate/dhafthar certificate.xlsx (1-row empty header template)"
+    ],
+    "mergedAdministrativeUnits": [
+      "GDh. Fares (93) + GDh. Maathodaa (199) + GDh. Faresmaathodaa (3) -> canonical GDh. Faresmaathodaa (295 voters, ward breakdown preserved)"
+    ]
+  }
+}

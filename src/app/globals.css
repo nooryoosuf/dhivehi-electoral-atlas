@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  /* Strict Colour System */
+  --ink: #101D2C;
+  --paper: #F4F2EC;
+  --ocean: #477D88;
+  --mist: #B8C9C5;
+  --signal: #D6A65D;
+  --white: #FFFFFF;
+  --muted: #747C84;
+  --border: #DFE2DE;
+  --subtle: #ECEDE8;
+
+  /* Typography Variables */
+  --font-mono-tech: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif-accent: "Instrument Serif", Georgia, serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--ocean);
+    color: var(--white);
+  }
+}
+
+/* Typography Utilities */
+.font-sans-ui {
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-data {
+  font-family: var(--font-mono-tech);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-editorial {
+  font-family: var(--font-serif-accent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Technical Pixel & Swiss Grid Surfaces */
+.bg-pixel-matrix {
+  background-image: radial-gradient(#DFE2DE 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.bg-pixel-matrix-subtle {
+  background-image: radial-gradient(#DFE2DE 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.pixel-crisp {
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+}
+
+/* Swiss Editorial Rules */
+.swiss-rule-t {
+  border-top: 1px solid var(--border);
+}
+
+.swiss-rule-b {
+  border-bottom: 1px solid var(--border);
+}
+
+.swiss-rule-ink {
+  border-top: 1.5px solid var(--ink);
+}
+
+/* MapLibre GL Technical Cartography Overrides */
+.maplibregl-popup-content {
+  background: #FFFFFF !important;
+  color: #101D2C !important;
+  border: 1px solid #101D2C !important;
+  border-radius: 0px !important;
+  box-shadow: 4px 4px 0px rgba(16, 29, 44, 0.08) !important;
+  padding: 10px 12px !important;
+  font-family: var(--font-geist-sans), system-ui, sans-serif !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: #101D2C !important;
+  border-bottom-color: #101D2C !important;
+}
+
+.maplibregl-ctrl-group {
+  background: #FFFFFF !important;
+  border: 1px solid #DFE2DE !important;
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+.maplibregl-ctrl-group button {
+  width: 30px !important;
+  height: 30px !important;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top: 1px solid #DFE2DE !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(244, 242, 236, 0.88) !important;
+  color: #747C84 !important;
+  font-family: var(--font-mono-tech) !important;
+  font-size: 10px !important;
+  border-radius: 0px !important;
+}
+
+/* Minimal Technical Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ECEDE8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8C9C5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #477D88;
+}

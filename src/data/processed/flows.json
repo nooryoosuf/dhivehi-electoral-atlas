@@ -1,0 +1,3782 @@
+[
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 267,
+    "shareOfOriginPct": 13.83
+  },
+  {
+    "fromSlug": "gdh-thinadhoo",
+    "fromName": "GDh. Thinadhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      72.99659,
+      0.53035
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 234,
+    "shareOfOriginPct": 16.41
+  },
+  {
+    "fromSlug": "gdh-gadhdhoo",
+    "fromName": "GDh. Gadhdhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.45833,
+      0.29025
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 223,
+    "shareOfOriginPct": 30.14
+  },
+  {
+    "fromSlug": "s-hithadhoo",
+    "fromName": "S. Hithadhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.08796,
+      -0.60619
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 193,
+    "shareOfOriginPct": 8.59
+  },
+  {
+    "fromSlug": "s-hulhudhoo",
+    "fromName": "S. Hulhudhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.2286,
+      -0.5858
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 171,
+    "shareOfOriginPct": 33.08
+  },
+  {
+    "fromSlug": "ga-dhevvadhoo",
+    "fromName": "GA. Dhevvadhoo",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.24213,
+      0.55681
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 157,
+    "shareOfOriginPct": 49.06
+  },
+  {
+    "fromSlug": "lh-hinnavaru",
+    "fromName": "Lh. Hinnavaru",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.4115,
+      5.49239
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 136,
+    "shareOfOriginPct": 15.08
+  },
+  {
+    "fromSlug": "ga-kolamaafushi",
+    "fromName": "GA. Kolamaafushi",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.1849,
+      0.8372
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 135,
+    "shareOfOriginPct": 25.19
+  },
+  {
+    "fromSlug": "s-feydhoo",
+    "fromName": "S. Feydhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.1364,
+      -0.6819
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 129,
+    "shareOfOriginPct": 13.41
+  },
+  {
+    "fromSlug": "ga-vilingili",
+    "fromName": "GA. Vilingili",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.4339,
+      0.7551
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 105,
+    "shareOfOriginPct": 18.07
+  },
+  {
+    "fromSlug": "ha-dhidhdhoo",
+    "fromName": "HA. Dhidhdhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.11335,
+      6.88905
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 100,
+    "shareOfOriginPct": 21.6
+  },
+  {
+    "fromSlug": "hdh-vaikaradhoo",
+    "fromName": "HDh. Vaikaradhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.95305,
+      6.54992
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 86,
+    "shareOfOriginPct": 40.76
+  },
+  {
+    "fromSlug": "ha-thakandhoo",
+    "fromName": "HA. Thakandhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.99557,
+      6.84445
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 82,
+    "shareOfOriginPct": 46.59
+  },
+  {
+    "fromSlug": "th-guraidhoo",
+    "fromName": "Th. Guraidhoo",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.31944,
+      2.32505
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 81,
+    "shareOfOriginPct": 39.13
+  },
+  {
+    "fromSlug": "ha-hoarafushi",
+    "fromName": "HA. Hoarafushi",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.89335,
+      6.97583
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 71,
+    "shareOfOriginPct": 17.97
+  },
+  {
+    "fromSlug": "s-maradhoo",
+    "fromName": "S. Maradhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.1194,
+      -0.6669
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 70,
+    "shareOfOriginPct": 9.31
+  },
+  {
+    "fromSlug": "gdh-rathafandhoo",
+    "fromName": "GDh. Rathafandhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.10468,
+      0.25287
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 68,
+    "shareOfOriginPct": 33.5
+  },
+  {
+    "fromSlug": "gdh-fiyoaree",
+    "fromName": "GDh. Fiyoaree",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.13662,
+      0.22114
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 66,
+    "shareOfOriginPct": 25.78
+  },
+  {
+    "fromSlug": "dh-kudahuvadhoo",
+    "fromName": "Dh. Kudahuvadhoo",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      72.89385,
+      2.67121
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 63,
+    "shareOfOriginPct": 18.98
+  },
+  {
+    "fromSlug": "lh-naifaru",
+    "fromName": "Lh. Naifaru",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.36524,
+      5.44478
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 59,
+    "shareOfOriginPct": 8.53
+  },
+  {
+    "fromSlug": "gdh-vaadhoo",
+    "fromName": "GDh. Vaadhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.2737,
+      0.22725
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 55,
+    "shareOfOriginPct": 19.1
+  },
+  {
+    "fromSlug": "hdh-maavaidhoo",
+    "fromName": "HDh. Maavaidhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.05393,
+      6.51542
+    ],
+    "toSlug": "hdh-nolhivaranfaru",
+    "toName": "HDh. Nolhivaranfaru",
+    "toAtoll": "HDh",
+    "toCoord": [
+      73.11705,
+      6.69333
+    ],
+    "voters": 55,
+    "shareOfOriginPct": 76.39
+  },
+  {
+    "fromSlug": "th-gaadhiffushi",
+    "fromName": "Th. Gaadhiffushi",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.21257,
+      2.253
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 55,
+    "shareOfOriginPct": 47.83
+  },
+  {
+    "fromSlug": "b-thulhaadhoo",
+    "fromName": "B. Thulhaadhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      72.84124,
+      5.02165
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 54,
+    "shareOfOriginPct": 13.27
+  },
+  {
+    "fromSlug": "n-velidhoo",
+    "fromName": "N. Velidhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.27297,
+      5.66413
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 50,
+    "shareOfOriginPct": 10.12
+  },
+  {
+    "fromSlug": "l-gan",
+    "fromName": "L. Gan",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.53657,
+      1.90676
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 49,
+    "shareOfOriginPct": 6.79
+  },
+  {
+    "fromSlug": "lh-kurendhoo",
+    "fromName": "Lh. Kurendhoo",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.46364,
+      5.33381
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 49,
+    "shareOfOriginPct": 13.65
+  },
+  {
+    "fromSlug": "r-dhuvaafaru",
+    "fromName": "R. Dhuvaafaru",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.04119,
+      5.62982
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 49,
+    "shareOfOriginPct": 16.96
+  },
+  {
+    "fromSlug": "gdh-hoandedhdhoo",
+    "fromName": "GDh. Hoandedhdhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.00502,
+      0.44419
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 48,
+    "shareOfOriginPct": 17.98
+  },
+  {
+    "fromSlug": "ha-kelaa",
+    "fromName": "HA. Kelaa",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.21551,
+      6.95183
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 48,
+    "shareOfOriginPct": 15.29
+  },
+  {
+    "fromSlug": "th-thimarafushi",
+    "fromName": "Th. Thimarafushi",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.14281,
+      2.20616
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 47,
+    "shareOfOriginPct": 12.81
+  },
+  {
+    "fromSlug": "ga-dhaandhoo",
+    "fromName": "GA. Dhaandhoo",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.46093,
+      0.62096
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 46,
+    "shareOfOriginPct": 13.57
+  },
+  {
+    "fromSlug": "gdh-faresmaathodaa",
+    "fromName": "GDh. Faresmaathodaa",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.1872,
+      0.199
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 40,
+    "shareOfOriginPct": 13.56
+  },
+  {
+    "fromSlug": "th-kinbidhoo",
+    "fromName": "Th. Kinbidhoo",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.06741,
+      2.16952
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 39,
+    "shareOfOriginPct": 13.4
+  },
+  {
+    "fromSlug": "m-kolhufushi",
+    "fromName": "M. Kolhufushi",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.42433,
+      2.78082
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 35,
+    "shareOfOriginPct": 20.0
+  },
+  {
+    "fromSlug": "ha-ihavandhoo",
+    "fromName": "HA. Ihavandhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.9263,
+      6.95492
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 34,
+    "shareOfOriginPct": 6.14
+  },
+  {
+    "fromSlug": "th-vilufushi",
+    "fromName": "Th. Vilufushi",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.30822,
+      2.5028
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 34,
+    "shareOfOriginPct": 14.59
+  },
+  {
+    "fromSlug": "ga-nilandhoo",
+    "fromName": "GA. Nilandhoo",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.44599,
+      0.63656
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 33,
+    "shareOfOriginPct": 25.38
+  },
+  {
+    "fromSlug": "n-manadhoo",
+    "fromName": "N. Manadhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.41238,
+      5.76667
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 33,
+    "shareOfOriginPct": 11.79
+  },
+  {
+    "fromSlug": "th-madifushi",
+    "fromName": "Th. Madifushi",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.3546,
+      2.35667
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 31,
+    "shareOfOriginPct": 18.02
+  },
+  {
+    "fromSlug": "s-meedhoo",
+    "fromName": "S. Meedhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.2319,
+      -0.5789
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 30,
+    "shareOfOriginPct": 9.01
+  },
+  {
+    "fromSlug": "b-eydhafushi",
+    "fromName": "B. Eydhafushi",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.07037,
+      5.10334
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 28,
+    "shareOfOriginPct": 12.79
+  },
+  {
+    "fromSlug": "n-landhoo",
+    "fromName": "N. Landhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.46654,
+      5.88164
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 28,
+    "shareOfOriginPct": 17.5
+  },
+  {
+    "fromSlug": "s-maradhoo-feydhoo",
+    "fromName": "S. Maradhoo-Feydhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.1281,
+      -0.6744
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 28,
+    "shareOfOriginPct": 7.07
+  },
+  {
+    "fromSlug": "aa-thoddoo",
+    "fromName": "AA. Thoddoo",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.95907,
+      4.43683
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 27,
+    "shareOfOriginPct": 8.28
+  },
+  {
+    "fromSlug": "gdh-madaveli",
+    "fromName": "GDh. Madaveli",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      72.99915,
+      0.45902
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 27,
+    "shareOfOriginPct": 10.76
+  },
+  {
+    "fromSlug": "l-isdhoo",
+    "fromName": "L. Isdhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.56846,
+      2.1191
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 27,
+    "shareOfOriginPct": 7.38
+  },
+  {
+    "fromSlug": "r-alifushi",
+    "fromName": "R. Alifushi",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.95302,
+      5.96722
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 27,
+    "shareOfOriginPct": 11.16
+  },
+  {
+    "fromSlug": "th-kandoodhoo",
+    "fromName": "Th. Kandoodhoo",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      72.91678,
+      2.32063
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 27,
+    "shareOfOriginPct": 22.88
+  },
+  {
+    "fromSlug": "ha-muraidhoo",
+    "fromName": "HA. Muraidhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.16717,
+      6.83778
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 26,
+    "shareOfOriginPct": 28.89
+  },
+  {
+    "fromSlug": "hdh-kunburudhoo",
+    "fromName": "HDh. Kunburudhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.02746,
+      6.65831
+    ],
+    "toSlug": "hdh-nolhivaranfaru",
+    "toName": "HDh. Nolhivaranfaru",
+    "toAtoll": "HDh",
+    "toCoord": [
+      73.11705,
+      6.69333
+    ],
+    "voters": 26,
+    "shareOfOriginPct": 96.3
+  },
+  {
+    "fromSlug": "n-fodhdhoo",
+    "fromName": "N. Fodhdhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.21609,
+      5.74378
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 26,
+    "shareOfOriginPct": 26.8
+  },
+  {
+    "fromSlug": "m-dhiggaru",
+    "fromName": "M. Dhiggaru",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.56193,
+      3.11384
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 25,
+    "shareOfOriginPct": 11.85
+  },
+  {
+    "fromSlug": "hdh-makunudhoo",
+    "fromName": "HDh. Makunudhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.70521,
+      6.4092
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 24,
+    "shareOfOriginPct": 16.78
+  },
+  {
+    "fromSlug": "hdh-nellaidhoo",
+    "fromName": "HDh. Nellaidhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.94704,
+      6.71483
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 24,
+    "shareOfOriginPct": 12.77
+  },
+  {
+    "fromSlug": "hdh-neykurendhoo",
+    "fromName": "HDh. Neykurendhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.97979,
+      6.5431
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 24,
+    "shareOfOriginPct": 15.69
+  },
+  {
+    "fromSlug": "v-keyodhoo",
+    "fromName": "V. Keyodhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.55028,
+      3.4621
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 24,
+    "shareOfOriginPct": 25.53
+  },
+  {
+    "fromSlug": "sh-maroshi",
+    "fromName": "Sh. Maroshi",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.06152,
+      6.20974
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 23,
+    "shareOfOriginPct": 46.0
+  },
+  {
+    "fromSlug": "aa-maalhos",
+    "fromName": "AA. Maalhos",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.71905,
+      3.98631
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 12.57
+  },
+  {
+    "fromSlug": "ha-baarah",
+    "fromName": "HA. Baarah",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.20768,
+      6.8169
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 15.83
+  },
+  {
+    "fromSlug": "ha-vashafaru",
+    "fromName": "HA. Vashafaru",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.15907,
+      6.89866
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 25.88
+  },
+  {
+    "fromSlug": "hdh-nolhivaram",
+    "fromName": "HDh. Nolhivaram",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.08248,
+      6.66253
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 12.29
+  },
+  {
+    "fromSlug": "k-kaashidhoo",
+    "fromName": "K. Kaashidhoo",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.45963,
+      4.957
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 9.65
+  },
+  {
+    "fromSlug": "r-rasmaadhoo",
+    "fromName": "R. Rasmaadhoo",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.04371,
+      5.56301
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 22,
+    "shareOfOriginPct": 17.19
+  },
+  {
+    "fromSlug": "b-kendhoo",
+    "fromName": "B. Kendhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.01023,
+      5.27535
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 21,
+    "shareOfOriginPct": 15.11
+  },
+  {
+    "fromSlug": "b-kudarikilu",
+    "fromName": "B. Kudarikilu",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.07094,
+      5.30029
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 21,
+    "shareOfOriginPct": 23.6
+  },
+  {
+    "fromSlug": "l-maavah",
+    "fromName": "L. Maavah",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.2434,
+      1.88588
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 21,
+    "shareOfOriginPct": 7.92
+  },
+  {
+    "fromSlug": "sh-kanditheemu",
+    "fromName": "Sh. Kanditheemu",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      72.91597,
+      6.44072
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 21,
+    "shareOfOriginPct": 10.99
+  },
+  {
+    "fromSlug": "v-thinadhoo",
+    "fromName": "V. Thinadhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.53806,
+      3.48782
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 21,
+    "shareOfOriginPct": 50.0
+  },
+  {
+    "fromSlug": "ga-kanduhulhudhoo",
+    "fromName": "GA. Kanduhulhudhoo",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.5397,
+      0.3578
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 20,
+    "shareOfOriginPct": 28.17
+  },
+  {
+    "fromSlug": "n-miladhoo",
+    "fromName": "N. Miladhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.36256,
+      5.7905
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 20,
+    "shareOfOriginPct": 9.3
+  },
+  {
+    "fromSlug": "sh-goidhoo",
+    "fromName": "Sh. Goidhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      72.92978,
+      6.43007
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 20,
+    "shareOfOriginPct": 29.85
+  },
+  {
+    "fromSlug": "b-goidhoo",
+    "fromName": "B. Goidhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.00029,
+      4.87091
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 13.01
+  },
+  {
+    "fromSlug": "hdh-kumundhoo",
+    "fromName": "HDh. Kumundhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.05175,
+      6.57126
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 12.26
+  },
+  {
+    "fromSlug": "l-maamendhoo",
+    "fromName": "L. Maamendhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.38997,
+      1.81809
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 9.18
+  },
+  {
+    "fromSlug": "n-kudafari",
+    "fromName": "N. Kudafari",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.40006,
+      5.88275
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 14.84
+  },
+  {
+    "fromSlug": "n-maafaru",
+    "fromName": "N. Maafaru",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.46873,
+      5.82408
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 10.05
+  },
+  {
+    "fromSlug": "sh-lhaimagu",
+    "fromName": "Sh. Lhaimagu",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.25137,
+      6.16397
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 13.48
+  },
+  {
+    "fromSlug": "th-omadhoo",
+    "fromName": "Th. Omadhoo",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.02381,
+      2.16777
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 19,
+    "shareOfOriginPct": 15.83
+  },
+  {
+    "fromSlug": "ga-gemanafushi",
+    "fromName": "GA. Gemanafushi",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.5681,
+      0.4439
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 18,
+    "shareOfOriginPct": 12.33
+  },
+  {
+    "fromSlug": "hdh-kulhudhuffushi",
+    "fromName": "HDh. Kulhudhuffushi",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.07094,
+      6.62293
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 18,
+    "shareOfOriginPct": 2.37
+  },
+  {
+    "fromSlug": "m-maduvvari",
+    "fromName": "M. Maduvvari",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.57126,
+      3.10463
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 18,
+    "shareOfOriginPct": 21.69
+  },
+  {
+    "fromSlug": "r-meedhoo",
+    "fromName": "R. Meedhoo",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.95546,
+      5.45801
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 18,
+    "shareOfOriginPct": 10.65
+  },
+  {
+    "fromSlug": "th-dhiyamigili",
+    "fromName": "Th. Dhiyamigili",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.33689,
+      2.34015
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 18,
+    "shareOfOriginPct": 12.08
+  },
+  {
+    "fromSlug": "aa-ukulhas",
+    "fromName": "AA. Ukulhas",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.86413,
+      4.21488
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 17,
+    "shareOfOriginPct": 7.83
+  },
+  {
+    "fromSlug": "b-fulhadhoo",
+    "fromName": "B. Fulhadhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      72.93182,
+      4.88466
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 17,
+    "shareOfOriginPct": 36.17
+  },
+  {
+    "fromSlug": "b-hithaadhoo",
+    "fromName": "B. Hithaadhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      72.92278,
+      5.00755
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 17,
+    "shareOfOriginPct": 8.21
+  },
+  {
+    "fromSlug": "v-rakeedhoo",
+    "fromName": "V. Rakeedhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.47,
+      3.31495
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 17,
+    "shareOfOriginPct": 25.37
+  },
+  {
+    "fromSlug": "dh-meedhoo",
+    "fromName": "Dh. Meedhoo",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      73.00641,
+      2.9984
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 10.96
+  },
+  {
+    "fromSlug": "gdh-nadellaa",
+    "fromName": "GDh. Nadellaa",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.04096,
+      0.29408
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 7.96
+  },
+  {
+    "fromSlug": "hdh-kurinbi",
+    "fromName": "HDh. Kurinbi",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.99656,
+      6.66561
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 16.16
+  },
+  {
+    "fromSlug": "n-maalhendhoo",
+    "fromName": "N. Maalhendhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.45612,
+      5.90227
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 12.7
+  },
+  {
+    "fromSlug": "r-maduvvari",
+    "fromName": "R. Maduvvari",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.89614,
+      5.48649
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 6.48
+  },
+  {
+    "fromSlug": "r-rasgetheemu",
+    "fromName": "R. Rasgetheemu",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.00298,
+      5.80775
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 16,
+    "shareOfOriginPct": 17.98
+  },
+  {
+    "fromSlug": "aa-feridhoo",
+    "fromName": "AA. Feridhoo",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.72546,
+      4.05105
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 15.31
+  },
+  {
+    "fromSlug": "b-dharavandhoo",
+    "fromName": "B. Dharavandhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.1304,
+      5.15676
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 13.16
+  },
+  {
+    "fromSlug": "hdh-finey",
+    "fromName": "HDh. Finey",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.05346,
+      6.74592
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 18.29
+  },
+  {
+    "fromSlug": "hdh-maavaidhoo",
+    "fromName": "HDh. Maavaidhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.05393,
+      6.51542
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 20.83
+  },
+  {
+    "fromSlug": "sh-milandhoo",
+    "fromName": "Sh. Milandhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.24441,
+      6.28697
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 1.98
+  },
+  {
+    "fromSlug": "v-fulidhoo",
+    "fromName": "V. Fulidhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.41605,
+      3.6803
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 15,
+    "shareOfOriginPct": 12.5
+  },
+  {
+    "fromSlug": "b-kamadhoo",
+    "fromName": "B. Kamadhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.13709,
+      5.28217
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 14,
+    "shareOfOriginPct": 10.85
+  },
+  {
+    "fromSlug": "l-gaadhoo",
+    "fromName": "L. Gaadhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.45202,
+      1.82143
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 14,
+    "shareOfOriginPct": 25.0
+  },
+  {
+    "fromSlug": "m-mulah",
+    "fromName": "M. Mulah",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.58419,
+      2.94634
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 14,
+    "shareOfOriginPct": 6.25
+  },
+  {
+    "fromSlug": "ga-maamendhoo",
+    "fromName": "GA. Maamendhoo",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.43869,
+      0.71324
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 13,
+    "shareOfOriginPct": 6.67
+  },
+  {
+    "fromSlug": "ha-thuraakunu",
+    "fromName": "HA. Thuraakunu",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.89892,
+      7.10395
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 13,
+    "shareOfOriginPct": 10.08
+  },
+  {
+    "fromSlug": "r-inguraidhoo",
+    "fromName": "R. Inguraidhoo",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.03662,
+      5.47686
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 13,
+    "shareOfOriginPct": 7.18
+  },
+  {
+    "fromSlug": "sh-bilehfahi",
+    "fromName": "Sh. Bilehfahi",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      72.9889,
+      6.3792
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 13,
+    "shareOfOriginPct": 14.77
+  },
+  {
+    "fromSlug": "adh-maamigili",
+    "fromName": "ADh. Maamigili",
+    "fromAtoll": "ADh",
+    "fromCoord": [
+      72.83121,
+      3.47584
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 12,
+    "shareOfOriginPct": 6.59
+  },
+  {
+    "fromSlug": "l-hithadhoo",
+    "fromName": "L. Hithadhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.38798,
+      1.79659
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 12,
+    "shareOfOriginPct": 5.06
+  },
+  {
+    "fromSlug": "n-lhohi",
+    "fromName": "N. Lhohi",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.3775,
+      5.81578
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 12,
+    "shareOfOriginPct": 8.89
+  },
+  {
+    "fromSlug": "sh-komandoo",
+    "fromName": "Sh. Komandoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.05385,
+      6.05398
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 12,
+    "shareOfOriginPct": 7.69
+  },
+  {
+    "fromSlug": "dh-hulhudheli",
+    "fromName": "Dh. Hulhudheli",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      72.84669,
+      2.85838
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 11,
+    "shareOfOriginPct": 10.68
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "adh-dhangethi",
+    "toName": "ADh. Dhangethi",
+    "toAtoll": "ADh",
+    "toCoord": [
+      72.95616,
+      3.60688
+    ],
+    "voters": 11,
+    "shareOfOriginPct": 0.57
+  },
+  {
+    "fromSlug": "k-maafushi",
+    "fromName": "K. Maafushi",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.48966,
+      3.94116
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 11,
+    "shareOfOriginPct": 2.54
+  },
+  {
+    "fromSlug": "r-hulhudhuffaaru",
+    "fromName": "R. Hulhudhuffaaru",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.01234,
+      5.76593
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 11,
+    "shareOfOriginPct": 7.64
+  },
+  {
+    "fromSlug": "sh-foakaidhoo",
+    "fromName": "Sh. Foakaidhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.14911,
+      6.32676
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 11,
+    "shareOfOriginPct": 6.01
+  },
+  {
+    "fromSlug": "aa-bodufolhudhoo",
+    "fromName": "AA. Bodufolhudhoo",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.77359,
+      4.18575
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 12.2
+  },
+  {
+    "fromSlug": "dh-bandidhoo",
+    "fromName": "Dh. Bandidhoo",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      72.99047,
+      2.93683
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 13.51
+  },
+  {
+    "fromSlug": "f-nilandhoo",
+    "fromName": "F. Nilandhoo",
+    "fromAtoll": "F",
+    "fromCoord": [
+      72.88989,
+      3.05612
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 17.24
+  },
+  {
+    "fromSlug": "ga-kondey",
+    "fromName": "GA. Kondey",
+    "fromAtoll": "GA",
+    "fromCoord": [
+      73.54933,
+      0.49961
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 18.87
+  },
+  {
+    "fromSlug": "hdh-nolhivaranfaru",
+    "fromName": "HDh. Nolhivaranfaru",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.11705,
+      6.69333
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 28.57
+  },
+  {
+    "fromSlug": "l-maabaidhoo",
+    "fromName": "L. Maabaidhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.53276,
+      2.02962
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 21.74
+  },
+  {
+    "fromSlug": "sh-maaungoodhoo",
+    "fromName": "Sh. Maaungoodhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.28372,
+      6.0367
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 10,
+    "shareOfOriginPct": 4.74
+  },
+  {
+    "fromSlug": "adh-dhangethi",
+    "fromName": "ADh. Dhangethi",
+    "fromAtoll": "ADh",
+    "fromCoord": [
+      72.95616,
+      3.60688
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 6.92
+  },
+  {
+    "fromSlug": "b-maalhos",
+    "fromName": "B. Maalhos",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.10807,
+      5.1348
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 8.33
+  },
+  {
+    "fromSlug": "ha-ihavandhoo",
+    "fromName": "HA. Ihavandhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.9263,
+      6.95492
+    ],
+    "toSlug": "k-guraidhoo",
+    "toName": "K. Guraidhoo",
+    "toAtoll": "K",
+    "toCoord": [
+      73.46609,
+      3.9017
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 1.62
+  },
+  {
+    "fromSlug": "l-fonadhoo",
+    "fromName": "L. Fonadhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.50256,
+      1.83332
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 4.35
+  },
+  {
+    "fromSlug": "l-kunahandhoo",
+    "fromName": "L. Kunahandhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.36833,
+      1.78392
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 13.43
+  },
+  {
+    "fromSlug": "m-muli",
+    "fromName": "M. Muli",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.5815,
+      2.92212
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 10.34
+  },
+  {
+    "fromSlug": "n-holhudhoo",
+    "fromName": "N. Holhudhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.26296,
+      5.75504
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 4.46
+  },
+  {
+    "fromSlug": "r-maduvvari",
+    "fromName": "R. Maduvvari",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.89614,
+      5.48649
+    ],
+    "toSlug": "gdh-gadhdhoo",
+    "toName": "GDh. Gadhdhoo",
+    "toAtoll": "GDh",
+    "toCoord": [
+      73.45833,
+      0.29025
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 3.64
+  },
+  {
+    "fromSlug": "sh-feevah",
+    "fromName": "Sh. Feevah",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.20955,
+      6.34897
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 9.18
+  },
+  {
+    "fromSlug": "th-buruni",
+    "fromName": "Th. Buruni",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.106,
+      2.55874
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 9,
+    "shareOfOriginPct": 15.79
+  },
+  {
+    "fromSlug": "dh-maaenboodhoo",
+    "fromName": "Dh. Maaenboodhoo",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      72.96342,
+      2.69574
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 12.12
+  },
+  {
+    "fromSlug": "ha-filladhoo",
+    "fromName": "HA. Filladhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.22825,
+      6.89694
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 12.9
+  },
+  {
+    "fromSlug": "hdh-hanimaadhoo",
+    "fromName": "HDh. Hanimaadhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.16602,
+      6.75139
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 3.85
+  },
+  {
+    "fromSlug": "hdh-naivaadhoo",
+    "fromName": "HDh. Naivaadhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      72.93472,
+      6.74711
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 7.08
+  },
+  {
+    "fromSlug": "k-dhiffushi",
+    "fromName": "K. Dhiffushi",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.71441,
+      4.44204
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 5.59
+  },
+  {
+    "fromSlug": "r-maakurathu",
+    "fromName": "R. Maakurathu",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.04333,
+      5.60618
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 6.15
+  },
+  {
+    "fromSlug": "sh-milandhoo",
+    "fromName": "Sh. Milandhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.24441,
+      6.28697
+    ],
+    "toSlug": "dh-kudahuvadhoo",
+    "toName": "Dh. Kudahuvadhoo",
+    "toAtoll": "Dh",
+    "toCoord": [
+      72.89385,
+      2.67121
+    ],
+    "voters": 8,
+    "shareOfOriginPct": 1.06
+  },
+  {
+    "fromSlug": "dh-rinbudhoo",
+    "fromName": "Dh. Rinbudhoo",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      72.89536,
+      2.9245
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 10.14
+  },
+  {
+    "fromSlug": "f-dharanboodhoo",
+    "fromName": "F. Dharanboodhoo",
+    "fromAtoll": "F",
+    "fromCoord": [
+      72.92531,
+      3.06308
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 13.46
+  },
+  {
+    "fromSlug": "k-gaafaru",
+    "fromName": "K. Gaafaru",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.49955,
+      4.73648
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 5.26
+  },
+  {
+    "fromSlug": "k-thulusdhoo",
+    "fromName": "K. Thulusdhoo",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.65191,
+      4.37485
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 6.67
+  },
+  {
+    "fromSlug": "l-dhanbidhoo",
+    "fromName": "L. Dhanbidhoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.54438,
+      2.09377
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 8.24
+  },
+  {
+    "fromSlug": "n-kendhikulhudhoo",
+    "fromName": "N. Kendhikulhudhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.41508,
+      5.95234
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 5.34
+  },
+  {
+    "fromSlug": "n-magoodhoo",
+    "fromName": "N. Magoodhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.36234,
+      5.7763
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 7,
+    "shareOfOriginPct": 10.29
+  },
+  {
+    "fromSlug": "aa-himandhoo",
+    "fromName": "AA. Himandhoo",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.74499,
+      3.92085
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 6,
+    "shareOfOriginPct": 5.45
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "aa-feridhoo",
+    "toName": "AA. Feridhoo",
+    "toAtoll": "AA",
+    "toCoord": [
+      72.72546,
+      4.05105
+    ],
+    "voters": 6,
+    "shareOfOriginPct": 0.31
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "l-gan",
+    "toName": "L. Gan",
+    "toAtoll": "L",
+    "toCoord": [
+      73.53657,
+      1.90676
+    ],
+    "voters": 6,
+    "shareOfOriginPct": 0.09
+  },
+  {
+    "fromSlug": "n-henbadhoo",
+    "fromName": "N. Henbadhoo",
+    "fromAtoll": "N",
+    "fromCoord": [
+      73.39282,
+      5.96763
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 6,
+    "shareOfOriginPct": 40.0
+  },
+  {
+    "fromSlug": "th-hirilandhoo",
+    "fromName": "Th. Hirilandhoo",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      72.93267,
+      2.2697
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 6,
+    "shareOfOriginPct": 4.92
+  },
+  {
+    "fromSlug": "adh-fenfushi",
+    "fromName": "ADh. Fenfushi",
+    "fromAtoll": "ADh",
+    "fromCoord": [
+      72.76037,
+      3.49532
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 7.25
+  },
+  {
+    "fromSlug": "b-goidhoo",
+    "fromName": "B. Goidhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.00029,
+      4.87091
+    ],
+    "toSlug": "b-eydhafushi",
+    "toName": "B. Eydhafushi",
+    "toAtoll": "B",
+    "toCoord": [
+      73.07037,
+      5.10334
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 3.42
+  },
+  {
+    "fromSlug": "dh-vaani",
+    "fromName": "Dh. Vaani",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      73.00283,
+      2.72543
+    ],
+    "toSlug": "dh-kudahuvadhoo",
+    "toName": "Dh. Kudahuvadhoo",
+    "toAtoll": "Dh",
+    "toCoord": [
+      72.89385,
+      2.67121
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 23.81
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "b-kudarikilu",
+    "toName": "B. Kudarikilu",
+    "toAtoll": "B",
+    "toCoord": [
+      73.07094,
+      5.30029
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 0.26
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "b-dharavandhoo",
+    "toName": "B. Dharavandhoo",
+    "toAtoll": "B",
+    "toCoord": [
+      73.1304,
+      5.15676
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 0.26
+  },
+  {
+    "fromSlug": "ha-molhadhoo",
+    "fromName": "HA. Molhadhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.99684,
+      7.01542
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 26.32
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "k-hinmafushi",
+    "toName": "K. Hinmafushi",
+    "toAtoll": "K",
+    "toCoord": [
+      73.5703,
+      4.3092
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 0.08
+  },
+  {
+    "fromSlug": "lh-olhuvelifushi",
+    "fromName": "Lh. Olhuvelifushi",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.60724,
+      5.2783
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 8.47
+  },
+  {
+    "fromSlug": "r-innamaadhoo",
+    "fromName": "R. Innamaadhoo",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.04402,
+      5.54944
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 4.27
+  },
+  {
+    "fromSlug": "s-hithadhoo",
+    "fromName": "S. Hithadhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.08796,
+      -0.60619
+    ],
+    "toSlug": "aa-feridhoo",
+    "toName": "AA. Feridhoo",
+    "toAtoll": "AA",
+    "toCoord": [
+      72.72546,
+      4.05105
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 0.22
+  },
+  {
+    "fromSlug": "sh-feydhoo",
+    "fromName": "Sh. Feydhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.04883,
+      6.36038
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 4.95
+  },
+  {
+    "fromSlug": "v-felidhoo",
+    "fromName": "V. Felidhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.54737,
+      3.47198
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 5,
+    "shareOfOriginPct": 10.2
+  },
+  {
+    "fromSlug": "aa-mathiveri",
+    "fromName": "AA. Mathiveri",
+    "fromAtoll": "AA",
+    "fromCoord": [
+      72.74605,
+      4.19207
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 2.9
+  },
+  {
+    "fromSlug": "adh-hangnaameedhoo",
+    "fromName": "ADh. Hangnaameedhoo",
+    "fromAtoll": "ADh",
+    "fromCoord": [
+      72.9562,
+      3.84902
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 8.51
+  },
+  {
+    "fromSlug": "b-fehendhoo",
+    "fromName": "B. Fehendhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      72.96764,
+      4.88199
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 15.38
+  },
+  {
+    "fromSlug": "f-bilehdhoo",
+    "fromName": "F. Bilehdhoo",
+    "fromAtoll": "F",
+    "fromCoord": [
+      72.9839,
+      3.1169
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 2.01
+  },
+  {
+    "fromSlug": "ha-maarandhoo",
+    "fromName": "HA. Maarandhoo",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      72.98438,
+      6.85241
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 13.79
+  },
+  {
+    "fromSlug": "ha-vashafaru",
+    "fromName": "HA. Vashafaru",
+    "fromAtoll": "HA",
+    "fromCoord": [
+      73.15907,
+      6.89866
+    ],
+    "toSlug": "b-dharavandhoo",
+    "toName": "B. Dharavandhoo",
+    "toAtoll": "B",
+    "toCoord": [
+      73.1304,
+      5.15676
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 4.71
+  },
+  {
+    "fromSlug": "hdh-faridhoo",
+    "fromName": "HDh. Faridhoo",
+    "fromAtoll": "HDh",
+    "fromCoord": [
+      73.05392,
+      6.78492
+    ],
+    "toSlug": "hdh-nolhivaranfaru",
+    "toName": "HDh. Nolhivaranfaru",
+    "toAtoll": "HDh",
+    "toCoord": [
+      73.11705,
+      6.69333
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 50.0
+  },
+  {
+    "fromSlug": "k-huraa",
+    "fromName": "K. Huraa",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.60132,
+      4.33377
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 5.63
+  },
+  {
+    "fromSlug": "k-kaashidhoo",
+    "fromName": "K. Kaashidhoo",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.45963,
+      4.957
+    ],
+    "toSlug": "lh-naifaru",
+    "toName": "Lh. Naifaru",
+    "toAtoll": "Lh",
+    "toCoord": [
+      73.36524,
+      5.44478
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 1.75
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "gdh-madaveli",
+    "toName": "GDh. Madaveli",
+    "toAtoll": "GDh",
+    "toCoord": [
+      72.99915,
+      0.45902
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.06
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "gdh-thinadhoo",
+    "toName": "GDh. Thinadhoo",
+    "toAtoll": "GDh",
+    "toCoord": [
+      72.99659,
+      0.53035
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.06
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "aa-ukulhas",
+    "toName": "AA. Ukulhas",
+    "toAtoll": "AA",
+    "toCoord": [
+      72.86413,
+      4.21488
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.06
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "hdh-kumundhoo",
+    "toName": "HDh. Kumundhoo",
+    "toAtoll": "HDh",
+    "toCoord": [
+      73.05175,
+      6.57126
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.06
+  },
+  {
+    "fromSlug": "k-male-city",
+    "fromName": "Malé City",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.51074,
+      4.17799
+    ],
+    "toSlug": "hdh-kulhudhuffushi",
+    "toName": "HDh. Kulhudhuffushi",
+    "toAtoll": "HDh",
+    "toCoord": [
+      73.07094,
+      6.62293
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.06
+  },
+  {
+    "fromSlug": "m-naalaafushi",
+    "fromName": "M. Naalaafushi",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.57722,
+      2.89594
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 6.06
+  },
+  {
+    "fromSlug": "m-veyvah",
+    "fromName": "M. Veyvah",
+    "fromAtoll": "M",
+    "fromCoord": [
+      73.59979,
+      2.9564
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 25.0
+  },
+  {
+    "fromSlug": "r-angolhitheemu",
+    "fromName": "R. Angolhitheemu",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.00663,
+      5.79298
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 12.12
+  },
+  {
+    "fromSlug": "r-maduvvari",
+    "fromName": "R. Maduvvari",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.89614,
+      5.48649
+    ],
+    "toSlug": "k-dhiffushi",
+    "toName": "K. Dhiffushi",
+    "toAtoll": "K",
+    "toCoord": [
+      73.71441,
+      4.44204
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 1.62
+  },
+  {
+    "fromSlug": "r-ungoofaaru",
+    "fromName": "R. Ungoofaaru",
+    "fromAtoll": "R",
+    "fromCoord": [
+      73.03017,
+      5.66806
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 2.15
+  },
+  {
+    "fromSlug": "r-vaadhoo",
+    "fromName": "R. Vaadhoo",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.9908,
+      5.85545
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 6.06
+  },
+  {
+    "fromSlug": "s-hithadhoo",
+    "fromName": "S. Hithadhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.08796,
+      -0.60619
+    ],
+    "toSlug": "dh-meedhoo",
+    "toName": "Dh. Meedhoo",
+    "toAtoll": "Dh",
+    "toCoord": [
+      73.00641,
+      2.9984
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.18
+  },
+  {
+    "fromSlug": "s-hithadhoo",
+    "fromName": "S. Hithadhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.08796,
+      -0.60619
+    ],
+    "toSlug": "k-guraidhoo",
+    "toName": "K. Guraidhoo",
+    "toAtoll": "K",
+    "toCoord": [
+      73.46609,
+      3.9017
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 0.18
+  },
+  {
+    "fromSlug": "sh-funadhoo",
+    "fromName": "Sh. Funadhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.29037,
+      6.14883
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 2.06
+  },
+  {
+    "fromSlug": "sh-noomaraa",
+    "fromName": "Sh. Noomaraa",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.06908,
+      6.43415
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 4,
+    "shareOfOriginPct": 6.78
+  },
+  {
+    "fromSlug": "adh-mahibadhoo",
+    "fromName": "ADh. Mahibadhoo",
+    "fromAtoll": "ADh",
+    "fromCoord": [
+      72.96961,
+      3.7572
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.55
+  },
+  {
+    "fromSlug": "b-dhonfan",
+    "fromName": "B. Dhonfanu",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.12305,
+      5.18811
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 6.52
+  },
+  {
+    "fromSlug": "b-kihaadhoo",
+    "fromName": "B. Kihaadhoo",
+    "fromAtoll": "B",
+    "fromCoord": [
+      73.12514,
+      5.21525
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 7.5
+  },
+  {
+    "fromSlug": "dh-vaani",
+    "fromName": "Dh. Vaani",
+    "fromAtoll": "Dh",
+    "fromCoord": [
+      73.00283,
+      2.72543
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 14.29
+  },
+  {
+    "fromSlug": "f-bilehdhoo",
+    "fromName": "F. Bilehdhoo",
+    "fromAtoll": "F",
+    "fromCoord": [
+      72.9839,
+      3.1169
+    ],
+    "toSlug": "f-magoodhoo",
+    "toName": "F. Magoodhoo",
+    "toAtoll": "F",
+    "toCoord": [
+      72.96414,
+      3.07854
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.51
+  },
+  {
+    "fromSlug": "f-magoodhoo",
+    "fromName": "F. Magoodhoo",
+    "fromAtoll": "F",
+    "fromCoord": [
+      72.96414,
+      3.07854
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 2.05
+  },
+  {
+    "fromSlug": "gdh-hoandedhdhoo",
+    "fromName": "GDh. Hoandedhdhoo",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.00502,
+      0.44419
+    ],
+    "toSlug": "gdh-thinadhoo",
+    "toName": "GDh. Thinadhoo",
+    "toAtoll": "GDh",
+    "toCoord": [
+      72.99659,
+      0.53035
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.12
+  },
+  {
+    "fromSlug": "gdh-madaveli",
+    "fromName": "GDh. Madaveli",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      72.99915,
+      0.45902
+    ],
+    "toSlug": "gdh-thinadhoo",
+    "toName": "GDh. Thinadhoo",
+    "toAtoll": "GDh",
+    "toCoord": [
+      72.99659,
+      0.53035
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.2
+  },
+  {
+    "fromSlug": "gdh-nadellaa",
+    "fromName": "GDh. Nadellaa",
+    "fromAtoll": "GDh",
+    "fromCoord": [
+      73.04096,
+      0.29408
+    ],
+    "toSlug": "gdh-thinadhoo",
+    "toName": "GDh. Thinadhoo",
+    "toAtoll": "GDh",
+    "toCoord": [
+      72.99659,
+      0.53035
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.49
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "dh-meedhoo",
+    "toName": "Dh. Meedhoo",
+    "toAtoll": "Dh",
+    "toCoord": [
+      73.00641,
+      2.9984
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 0.16
+  },
+  {
+    "fromSlug": "gn-fuvahmulah",
+    "fromName": "Gn. Fuvahmulah",
+    "fromAtoll": "Gn",
+    "fromCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "toSlug": "k-huraa",
+    "toName": "K. Huraa",
+    "toAtoll": "K",
+    "toCoord": [
+      73.60132,
+      4.33377
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 0.16
+  },
+  {
+    "fromSlug": "k-guraidhoo",
+    "fromName": "K. Guraidhoo",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.46609,
+      3.9017
+    ],
+    "toSlug": "k-male-city",
+    "toName": "Malé City",
+    "toAtoll": "K",
+    "toCoord": [
+      73.51074,
+      4.17799
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 0.84
+  },
+  {
+    "fromSlug": "k-hinmafushi",
+    "fromName": "K. Hinmafushi",
+    "fromAtoll": "K",
+    "fromCoord": [
+      73.5703,
+      4.3092
+    ],
+    "toSlug": "k-maafushi",
+    "toName": "K. Maafushi",
+    "toAtoll": "K",
+    "toCoord": [
+      73.48966,
+      3.94116
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 2.94
+  },
+  {
+    "fromSlug": "l-mundoo",
+    "fromName": "L. Mundoo",
+    "fromAtoll": "L",
+    "fromCoord": [
+      73.53384,
+      2.01118
+    ],
+    "toSlug": "l-gan",
+    "toName": "L. Gan",
+    "toAtoll": "L",
+    "toCoord": [
+      73.53657,
+      1.90676
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 15.0
+  },
+  {
+    "fromSlug": "lh-naifaru",
+    "fromName": "Lh. Naifaru",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.36524,
+      5.44478
+    ],
+    "toSlug": "aa-feridhoo",
+    "toName": "AA. Feridhoo",
+    "toAtoll": "AA",
+    "toCoord": [
+      72.72546,
+      4.05105
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 0.43
+  },
+  {
+    "fromSlug": "lh-olhuvelifushi",
+    "fromName": "Lh. Olhuvelifushi",
+    "fromAtoll": "Lh",
+    "fromCoord": [
+      73.60724,
+      5.2783
+    ],
+    "toSlug": "k-dhiffushi",
+    "toName": "K. Dhiffushi",
+    "toAtoll": "K",
+    "toCoord": [
+      73.71441,
+      4.44204
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 5.08
+  },
+  {
+    "fromSlug": "r-alifushi",
+    "fromName": "R. Alifushi",
+    "fromAtoll": "R",
+    "fromCoord": [
+      72.95302,
+      5.96722
+    ],
+    "toSlug": "dh-kudahuvadhoo",
+    "toName": "Dh. Kudahuvadhoo",
+    "toAtoll": "Dh",
+    "toCoord": [
+      72.89385,
+      2.67121
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.24
+  },
+  {
+    "fromSlug": "s-feydhoo",
+    "fromName": "S. Feydhoo",
+    "fromAtoll": "S",
+    "fromCoord": [
+      73.1364,
+      -0.6819
+    ],
+    "toSlug": "gn-fuvahmulah",
+    "toName": "Gn. Fuvahmulah",
+    "toAtoll": "Gn",
+    "toCoord": [
+      73.4255,
+      -0.30053
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 0.31
+  },
+  {
+    "fromSlug": "sh-foakaidhoo",
+    "fromName": "Sh. Foakaidhoo",
+    "fromAtoll": "Sh",
+    "fromCoord": [
+      73.14911,
+      6.32676
+    ],
+    "toSlug": "k-huraa",
+    "toName": "K. Huraa",
+    "toAtoll": "K",
+    "toCoord": [
+      73.60132,
+      4.33377
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 1.64
+  },
+  {
+    "fromSlug": "th-dhiyamigili",
+    "fromName": "Th. Dhiyamigili",
+    "fromAtoll": "Th",
+    "fromCoord": [
+      73.33689,
+      2.34015
+    ],
+    "toSlug": "lh-hinnavaru",
+    "toName": "Lh. Hinnavaru",
+    "toAtoll": "Lh",
+    "toCoord": [
+      73.4115,
+      5.49239
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 2.01
+  },
+  {
+    "fromSlug": "v-keyodhoo",
+    "fromName": "V. Keyodhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.55028,
+      3.4621
+    ],
+    "toSlug": "adh-hangnaameedhoo",
+    "toName": "ADh. Hangnaameedhoo",
+    "toAtoll": "ADh",
+    "toCoord": [
+      72.9562,
+      3.84902
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 3.19
+  },
+  {
+    "fromSlug": "v-rakeedhoo",
+    "fromName": "V. Rakeedhoo",
+    "fromAtoll": "V",
+    "fromCoord": [
+      73.47,
+      3.31495
+    ],
+    "toSlug": "v-keyodhoo",
+    "toName": "V. Keyodhoo",
+    "toAtoll": "V",
+    "toCoord": [
+      73.55028,
+      3.4621
+    ],
+    "voters": 3,
+    "shareOfOriginPct": 4.48
+  }
+]

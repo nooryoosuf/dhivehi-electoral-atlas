@@ -1,0 +1,1641 @@
+[
+  {
+    "code": "HA",
+    "slug": "ha",
+    "order": 1,
+    "name": "Haa Alifu",
+    "officialName": "Thiladhunmathi Uthuruburi",
+    "dhivehiName": "ހއ. ތިލަދުންމަތީ އުތުރުބުރި",
+    "capital": "Dhidhdhoo",
+    "region": "Upper North",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "bbox": [
+      72.8133,
+      6.7369,
+      73.3083,
+      7.184
+    ],
+    "center": [
+      73.0608,
+      6.9604
+    ],
+    "islandCount": 14,
+    "inhabitedCount2011": 14,
+    "constituencies": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05"
+    ],
+    "largestIsland": {
+      "slug": "ha-ihavandhoo",
+      "name": "Ihavandhoo",
+      "voters2011": 554
+    },
+    "metrics2011": {
+      "registeredVoters": 2534,
+      "nationalSharePct": 5.5,
+      "male": 1483,
+      "female": 1051,
+      "femalePct": 41.48,
+      "youthCount": 1172,
+      "youthPct": 46.25,
+      "nationalCouncilCount": 36,
+      "householdsCount": 1282,
+      "avgVotersPerHousehold": 1.98,
+      "votingOnHomeIsland": 2036,
+      "votingInMale": 438,
+      "votingOtherIsland": 60,
+      "homeRetentionPct": 80.35,
+      "maleOutflowPct": 17.28,
+      "ballotsHostedHere": 2055,
+      "netBallotBalance": -479
+    },
+    "metrics2008": {
+      "islandsCovered": 14,
+      "islandsTotal": 14,
+      "coveragePct": 100.0,
+      "totalListed": 18763,
+      "livingListed": 18730,
+      "eligible18Plus": 12734,
+      "male": 9763,
+      "female": 8964,
+      "femalePct": 47.87,
+      "ageCohorts": {
+        "18-24": 3719,
+        "25-34": 3207,
+        "35-44": 2332,
+        "45-54": 1702,
+        "55-64": 715,
+        "65+": 1059
+      },
+      "mobility": {
+        "onIsland": 15589,
+        "inMale": 2510,
+        "inResort": 147,
+        "inOtherIsland": 451,
+        "abroad": 33,
+        "offIslandPct": 16.77
+      }
+    },
+    "rank2011": 4
+  },
+  {
+    "code": "HDh",
+    "slug": "hdh",
+    "order": 2,
+    "name": "Haa Dhaalu",
+    "officialName": "Thiladhunmathi Dhekunuburi",
+    "dhivehiName": "ހދ. ތިލަދުންމަތީ ދެކުނުބުރި",
+    "capital": "Kulhudhuffushi",
+    "region": "Upper North",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "bbox": [
+      72.6252,
+      6.3292,
+      73.246,
+      6.8649
+    ],
+    "center": [
+      72.9356,
+      6.5971
+    ],
+    "islandCount": 16,
+    "inhabitedCount2011": 16,
+    "constituencies": [
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05"
+    ],
+    "largestIsland": {
+      "slug": "hdh-kulhudhuffushi",
+      "name": "Kulhudhuffushi",
+      "voters2011": 759
+    },
+    "metrics2011": {
+      "registeredVoters": 2440,
+      "nationalSharePct": 5.29,
+      "male": 1530,
+      "female": 910,
+      "femalePct": 37.3,
+      "youthCount": 1266,
+      "youthPct": 51.89,
+      "nationalCouncilCount": 37,
+      "householdsCount": 1386,
+      "avgVotersPerHousehold": 1.76,
+      "votingOnHomeIsland": 2025,
+      "votingInMale": 292,
+      "votingOtherIsland": 123,
+      "homeRetentionPct": 82.99,
+      "maleOutflowPct": 11.97,
+      "ballotsHostedHere": 2135,
+      "netBallotBalance": -305
+    },
+    "metrics2008": {
+      "islandsCovered": 16,
+      "islandsTotal": 16,
+      "coveragePct": 100.0,
+      "totalListed": 19752,
+      "livingListed": 19486,
+      "eligible18Plus": 14590,
+      "male": 9934,
+      "female": 9550,
+      "femalePct": 49.01,
+      "ageCohorts": {
+        "18-24": 4190,
+        "25-34": 3682,
+        "35-44": 2654,
+        "45-54": 1896,
+        "55-64": 890,
+        "65+": 1278
+      },
+      "mobility": {
+        "onIsland": 15617,
+        "inMale": 2209,
+        "inResort": 473,
+        "inOtherIsland": 1120,
+        "abroad": 67,
+        "offIslandPct": 19.86
+      }
+    },
+    "rank2011": 5
+  },
+  {
+    "code": "Sh",
+    "slug": "sh",
+    "order": 3,
+    "name": "Shaviyani",
+    "officialName": "Miladhunmadulu Uthuruburi",
+    "dhivehiName": "ށ. މިލަދުންމަޑުލު އުތުރުބުރި",
+    "capital": "Funadhoo",
+    "region": "Upper North",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "bbox": [
+      72.836,
+      5.9567,
+      73.3704,
+      6.5207
+    ],
+    "center": [
+      73.1032,
+      6.2387
+    ],
+    "islandCount": 14,
+    "inhabitedCount2011": 14,
+    "constituencies": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "largestIsland": {
+      "slug": "sh-milandhoo",
+      "name": "Milandhoo",
+      "voters2011": 757
+    },
+    "metrics2011": {
+      "registeredVoters": 2344,
+      "nationalSharePct": 5.08,
+      "male": 1287,
+      "female": 1057,
+      "femalePct": 45.09,
+      "youthCount": 1287,
+      "youthPct": 54.91,
+      "nationalCouncilCount": 28,
+      "householdsCount": 1139,
+      "avgVotersPerHousehold": 2.06,
+      "votingOnHomeIsland": 2125,
+      "votingInMale": 167,
+      "votingOtherIsland": 52,
+      "homeRetentionPct": 90.66,
+      "maleOutflowPct": 7.12,
+      "ballotsHostedHere": 2144,
+      "netBallotBalance": -200
+    },
+    "metrics2008": {
+      "islandsCovered": 14,
+      "islandsTotal": 14,
+      "coveragePct": 100.0,
+      "totalListed": 13302,
+      "livingListed": 12883,
+      "eligible18Plus": 9140,
+      "male": 6630,
+      "female": 6251,
+      "femalePct": 48.53,
+      "ageCohorts": {
+        "18-24": 2572,
+        "25-34": 2465,
+        "35-44": 1747,
+        "45-54": 1095,
+        "55-64": 514,
+        "65+": 747
+      },
+      "mobility": {
+        "onIsland": 11161,
+        "inMale": 998,
+        "inResort": 208,
+        "inOtherIsland": 497,
+        "abroad": 19,
+        "offIslandPct": 13.37
+      }
+    },
+    "rank2011": 7
+  },
+  {
+    "code": "N",
+    "slug": "n",
+    "order": 4,
+    "name": "Noonu",
+    "officialName": "Miladhunmadulu Dhekunuburi",
+    "dhivehiName": "ނ. މިލަދުންމަޑުލު ދެކުނުބުރި",
+    "capital": "Manadhoo",
+    "region": "North",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "bbox": [
+      73.1361,
+      5.5841,
+      73.5487,
+      6.0476
+    ],
+    "center": [
+      73.3424,
+      5.8159
+    ],
+    "islandCount": 13,
+    "inhabitedCount2011": 13,
+    "constituencies": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "largestIsland": {
+      "slug": "n-velidhoo",
+      "name": "Velidhoo",
+      "voters2011": 494
+    },
+    "metrics2011": {
+      "registeredVoters": 2240,
+      "nationalSharePct": 4.86,
+      "male": 1356,
+      "female": 884,
+      "femalePct": 39.46,
+      "youthCount": 1222,
+      "youthPct": 54.55,
+      "nationalCouncilCount": 30,
+      "householdsCount": 1039,
+      "avgVotersPerHousehold": 2.16,
+      "votingOnHomeIsland": 1934,
+      "votingInMale": 252,
+      "votingOtherIsland": 54,
+      "homeRetentionPct": 86.34,
+      "maleOutflowPct": 11.25,
+      "ballotsHostedHere": 1977,
+      "netBallotBalance": -263
+    },
+    "metrics2008": {
+      "islandsCovered": 12,
+      "islandsTotal": 13,
+      "coveragePct": 92.3,
+      "totalListed": 12878,
+      "livingListed": 12784,
+      "eligible18Plus": 8703,
+      "male": 6555,
+      "female": 6229,
+      "femalePct": 48.72,
+      "ageCohorts": {
+        "18-24": 2570,
+        "25-34": 2289,
+        "35-44": 1544,
+        "45-54": 1147,
+        "55-64": 477,
+        "65+": 676
+      },
+      "mobility": {
+        "onIsland": 9581,
+        "inMale": 1693,
+        "inResort": 289,
+        "inOtherIsland": 526,
+        "abroad": 695,
+        "offIslandPct": 25.05
+      }
+    },
+    "rank2011": 9
+  },
+  {
+    "code": "R",
+    "slug": "r",
+    "order": 5,
+    "name": "Raa",
+    "officialName": "Maalhosmadulu Uthuruburi",
+    "dhivehiName": "ރ. މާޅޮސްމަޑުލު އުތުރުބުރި",
+    "capital": "Ungoofaaru",
+    "region": "North",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "bbox": [
+      72.7752,
+      5.3684,
+      73.124,
+      6.0472
+    ],
+    "center": [
+      72.9496,
+      5.7078
+    ],
+    "islandCount": 16,
+    "inhabitedCount2011": 16,
+    "constituencies": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "largestIsland": {
+      "slug": "r-dhuvaafaru",
+      "name": "Dhuvaafaru",
+      "voters2011": 289
+    },
+    "metrics2011": {
+      "registeredVoters": 2090,
+      "nationalSharePct": 4.53,
+      "male": 1334,
+      "female": 756,
+      "femalePct": 36.17,
+      "youthCount": 1196,
+      "youthPct": 57.22,
+      "nationalCouncilCount": 40,
+      "householdsCount": 1181,
+      "avgVotersPerHousehold": 1.77,
+      "votingOnHomeIsland": 1848,
+      "votingInMale": 200,
+      "votingOtherIsland": 42,
+      "homeRetentionPct": 88.42,
+      "maleOutflowPct": 9.57,
+      "ballotsHostedHere": 1879,
+      "netBallotBalance": -211
+    },
+    "metrics2008": {
+      "islandsCovered": 13,
+      "islandsTotal": 16,
+      "coveragePct": 81.2,
+      "totalListed": 14895,
+      "livingListed": 14708,
+      "eligible18Plus": 9784,
+      "male": 7670,
+      "female": 7036,
+      "femalePct": 47.84,
+      "ageCohorts": {
+        "18-24": 2826,
+        "25-34": 2603,
+        "35-44": 1790,
+        "45-54": 1228,
+        "55-64": 477,
+        "65+": 860
+      },
+      "mobility": {
+        "onIsland": 12024,
+        "inMale": 1620,
+        "inResort": 191,
+        "inOtherIsland": 809,
+        "abroad": 64,
+        "offIslandPct": 18.25
+      }
+    },
+    "rank2011": 11
+  },
+  {
+    "code": "B",
+    "slug": "b",
+    "order": 6,
+    "name": "Baa",
+    "officialName": "Maalhosmadulu Dhekunuburi",
+    "dhivehiName": "ބ. މާޅޮސްމަޑުލު ދެކުނުބުރި",
+    "capital": "Eydhafushi",
+    "region": "North",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "bbox": [
+      72.7612,
+      4.7909,
+      73.2171,
+      5.3803
+    ],
+    "center": [
+      72.9892,
+      5.0856
+    ],
+    "islandCount": 13,
+    "inhabitedCount2011": 13,
+    "constituencies": [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    "largestIsland": {
+      "slug": "b-thulhaadhoo",
+      "name": "Thulhaadhoo",
+      "voters2011": 407
+    },
+    "metrics2011": {
+      "registeredVoters": 1717,
+      "nationalSharePct": 3.72,
+      "male": 974,
+      "female": 743,
+      "femalePct": 43.27,
+      "youthCount": 840,
+      "youthPct": 48.92,
+      "nationalCouncilCount": 24,
+      "householdsCount": 814,
+      "avgVotersPerHousehold": 2.11,
+      "votingOnHomeIsland": 1462,
+      "votingInMale": 225,
+      "votingOtherIsland": 30,
+      "homeRetentionPct": 85.15,
+      "maleOutflowPct": 13.1,
+      "ballotsHostedHere": 1541,
+      "netBallotBalance": -176
+    },
+    "metrics2008": {
+      "islandsCovered": 13,
+      "islandsTotal": 13,
+      "coveragePct": 100.0,
+      "totalListed": 11093,
+      "livingListed": 10958,
+      "eligible18Plus": 8316,
+      "male": 5694,
+      "female": 5264,
+      "femalePct": 48.04,
+      "ageCohorts": {
+        "18-24": 2211,
+        "25-34": 2261,
+        "35-44": 1597,
+        "45-54": 1144,
+        "55-64": 447,
+        "65+": 656
+      },
+      "mobility": {
+        "onIsland": 9264,
+        "inMale": 1015,
+        "inResort": 277,
+        "inOtherIsland": 388,
+        "abroad": 14,
+        "offIslandPct": 15.46
+      }
+    },
+    "rank2011": 14
+  },
+  {
+    "code": "Lh",
+    "slug": "lh",
+    "order": 7,
+    "name": "Lhaviyani",
+    "officialName": "Faadhippolhu",
+    "dhivehiName": "ޅ. ފާދިއްޕޮޅު",
+    "capital": "Naifaru",
+    "region": "North",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "bbox": [
+      73.2852,
+      5.1983,
+      73.6872,
+      5.5724
+    ],
+    "center": [
+      73.4862,
+      5.3853
+    ],
+    "islandCount": 5,
+    "inhabitedCount2011": 4,
+    "constituencies": [
+      "G01",
+      "G02",
+      "G03"
+    ],
+    "largestIsland": {
+      "slug": "lh-hinnavaru",
+      "name": "Hinnavaru",
+      "voters2011": 902
+    },
+    "metrics2011": {
+      "registeredVoters": 2012,
+      "nationalSharePct": 4.36,
+      "male": 1226,
+      "female": 786,
+      "femalePct": 39.07,
+      "youthCount": 992,
+      "youthPct": 49.3,
+      "nationalCouncilCount": 39,
+      "householdsCount": 816,
+      "avgVotersPerHousehold": 2.47,
+      "votingOnHomeIsland": 1722,
+      "votingInMale": 249,
+      "votingOtherIsland": 41,
+      "homeRetentionPct": 85.59,
+      "maleOutflowPct": 12.38,
+      "ballotsHostedHere": 1770,
+      "netBallotBalance": -242
+    },
+    "metrics2008": {
+      "islandsCovered": 5,
+      "islandsTotal": 5,
+      "coveragePct": 100.0,
+      "totalListed": 11562,
+      "livingListed": 11542,
+      "eligible18Plus": 7947,
+      "male": 6009,
+      "female": 5531,
+      "femalePct": 47.93,
+      "ageCohorts": {
+        "18-24": 2145,
+        "25-34": 1981,
+        "35-44": 1571,
+        "45-54": 1174,
+        "55-64": 387,
+        "65+": 689
+      },
+      "mobility": {
+        "onIsland": 8924,
+        "inMale": 1840,
+        "inResort": 350,
+        "inOtherIsland": 342,
+        "abroad": 86,
+        "offIslandPct": 22.68
+      }
+    },
+    "rank2011": 12
+  },
+  {
+    "code": "K",
+    "slug": "k",
+    "order": 8,
+    "name": "Kaafu",
+    "officialName": "Malé Atholhu",
+    "dhivehiName": "ކ. މާލެ އަތޮޅު",
+    "capital": "Thulusdhoo",
+    "region": "North Central",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "bbox": [
+      73.3796,
+      3.8217,
+      73.7944,
+      5.037
+    ],
+    "center": [
+      73.587,
+      4.4293
+    ],
+    "islandCount": 10,
+    "inhabitedCount2011": 10,
+    "constituencies": [
+      "0",
+      "H01",
+      "H02",
+      "H03",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11"
+    ],
+    "largestIsland": {
+      "slug": "k-male-city",
+      "name": "Malé City",
+      "voters2011": 6549
+    },
+    "metrics2011": {
+      "registeredVoters": 8189,
+      "nationalSharePct": 17.76,
+      "male": 5245,
+      "female": 2944,
+      "femalePct": 35.95,
+      "youthCount": 3248,
+      "youthPct": 39.66,
+      "nationalCouncilCount": 224,
+      "householdsCount": 3501,
+      "avgVotersPerHousehold": 2.34,
+      "votingOnHomeIsland": 8003,
+      "votingInMale": 64,
+      "votingOtherIsland": 122,
+      "homeRetentionPct": 97.73,
+      "maleOutflowPct": 0.78,
+      "ballotsHostedHere": 13257,
+      "netBallotBalance": 5068
+    },
+    "metrics2008": {
+      "islandsCovered": 10,
+      "islandsTotal": 10,
+      "coveragePct": 100.0,
+      "totalListed": 61555,
+      "livingListed": 61301,
+      "eligible18Plus": 45713,
+      "male": 32324,
+      "female": 28973,
+      "femalePct": 47.27,
+      "ageCohorts": {
+        "18-24": 10125,
+        "25-34": 11610,
+        "35-44": 9563,
+        "45-54": 6704,
+        "55-64": 3411,
+        "65+": 4300
+      },
+      "mobility": {
+        "onIsland": 60149,
+        "inMale": 756,
+        "inResort": 139,
+        "inOtherIsland": 252,
+        "abroad": 5,
+        "offIslandPct": 1.88
+      }
+    },
+    "rank2011": 1
+  },
+  {
+    "code": "AA",
+    "slug": "aa",
+    "order": 9,
+    "name": "Alifu Alifu",
+    "officialName": "Ari Atholhu Uthuruburi",
+    "dhivehiName": "އއ. އަރިއަތޮޅު އުތުރުބުރި",
+    "capital": "Rasdhoo",
+    "region": "North Central",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "bbox": [
+      72.639,
+      3.8409,
+      73.072,
+      4.5168
+    ],
+    "center": [
+      72.8555,
+      4.1788
+    ],
+    "islandCount": 8,
+    "inhabitedCount2011": 8,
+    "constituencies": [
+      "U01",
+      "U02"
+    ],
+    "largestIsland": {
+      "slug": "aa-thoddoo",
+      "name": "Thoddoo",
+      "voters2011": 326
+    },
+    "metrics2011": {
+      "registeredVoters": 1272,
+      "nationalSharePct": 2.76,
+      "male": 740,
+      "female": 532,
+      "femalePct": 41.82,
+      "youthCount": 755,
+      "youthPct": 59.36,
+      "nationalCouncilCount": 28,
+      "householdsCount": 510,
+      "avgVotersPerHousehold": 2.49,
+      "votingOnHomeIsland": 1148,
+      "votingInMale": 103,
+      "votingOtherIsland": 21,
+      "homeRetentionPct": 90.25,
+      "maleOutflowPct": 8.1,
+      "ballotsHostedHere": 1218,
+      "netBallotBalance": -54
+    },
+    "metrics2008": {
+      "islandsCovered": 7,
+      "islandsTotal": 8,
+      "coveragePct": 87.5,
+      "totalListed": 5435,
+      "livingListed": 5434,
+      "eligible18Plus": 3059,
+      "male": 2839,
+      "female": 2594,
+      "femalePct": 47.75,
+      "ageCohorts": {
+        "18-24": 955,
+        "25-34": 848,
+        "35-44": 530,
+        "45-54": 367,
+        "55-64": 153,
+        "65+": 206
+      },
+      "mobility": {
+        "onIsland": 4750,
+        "inMale": 480,
+        "inResort": 101,
+        "inOtherIsland": 75,
+        "abroad": 28,
+        "offIslandPct": 12.59
+      }
+    },
+    "rank2011": 15
+  },
+  {
+    "code": "ADh",
+    "slug": "adh",
+    "order": 10,
+    "name": "Alifu Dhaalu",
+    "officialName": "Ari Atholhu Dhekunuburi",
+    "dhivehiName": "އދ. އަރިއަތޮޅު ދެކުނުބުރި",
+    "capital": "Mahibadhoo",
+    "region": "North Central",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "bbox": [
+      72.6301,
+      3.3958,
+      73.0496,
+      3.929
+    ],
+    "center": [
+      72.8399,
+      3.6624
+    ],
+    "islandCount": 10,
+    "inhabitedCount2011": 10,
+    "constituencies": [
+      "I01",
+      "I02"
+    ],
+    "largestIsland": {
+      "slug": "adh-mahibadhoo",
+      "name": "Mahibadhoo",
+      "voters2011": 194
+    },
+    "metrics2011": {
+      "registeredVoters": 880,
+      "nationalSharePct": 1.91,
+      "male": 582,
+      "female": 298,
+      "femalePct": 33.86,
+      "youthCount": 486,
+      "youthPct": 55.23,
+      "nationalCouncilCount": 18,
+      "householdsCount": 468,
+      "avgVotersPerHousehold": 1.88,
+      "votingOnHomeIsland": 833,
+      "votingInMale": 39,
+      "votingOtherIsland": 8,
+      "homeRetentionPct": 94.66,
+      "maleOutflowPct": 4.43,
+      "ballotsHostedHere": 901,
+      "netBallotBalance": 21
+    },
+    "metrics2008": {
+      "islandsCovered": 10,
+      "islandsTotal": 10,
+      "coveragePct": 100.0,
+      "totalListed": 9274,
+      "livingListed": 9132,
+      "eligible18Plus": 6162,
+      "male": 4584,
+      "female": 4539,
+      "femalePct": 49.75,
+      "ageCohorts": {
+        "18-24": 1931,
+        "25-34": 1589,
+        "35-44": 1031,
+        "45-54": 787,
+        "55-64": 305,
+        "65+": 519
+      },
+      "mobility": {
+        "onIsland": 7331,
+        "inMale": 781,
+        "inResort": 465,
+        "inOtherIsland": 536,
+        "abroad": 19,
+        "offIslandPct": 19.72
+      }
+    },
+    "rank2011": 16
+  },
+  {
+    "code": "V",
+    "slug": "v",
+    "order": 11,
+    "name": "Vaavu",
+    "officialName": "Felidhu Atholhu",
+    "dhivehiName": "ވ. ފެލިދޫ އަތޮޅު",
+    "capital": "Felidhoo",
+    "region": "North Central",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "bbox": [
+      73.3361,
+      3.2349,
+      73.6303,
+      3.7603
+    ],
+    "center": [
+      73.4832,
+      3.4976
+    ],
+    "islandCount": 5,
+    "inhabitedCount2011": 5,
+    "constituencies": [
+      "J01",
+      "J02"
+    ],
+    "largestIsland": {
+      "slug": "v-fulidhoo",
+      "name": "Fulidhoo",
+      "voters2011": 120
+    },
+    "metrics2011": {
+      "registeredVoters": 372,
+      "nationalSharePct": 0.81,
+      "male": 232,
+      "female": 140,
+      "femalePct": 37.63,
+      "youthCount": 206,
+      "youthPct": 55.38,
+      "nationalCouncilCount": 12,
+      "householdsCount": 164,
+      "avgVotersPerHousehold": 2.27,
+      "votingOnHomeIsland": 276,
+      "votingInMale": 82,
+      "votingOtherIsland": 14,
+      "homeRetentionPct": 74.19,
+      "maleOutflowPct": 22.04,
+      "ballotsHostedHere": 285,
+      "netBallotBalance": -87
+    },
+    "metrics2008": {
+      "islandsCovered": 5,
+      "islandsTotal": 5,
+      "coveragePct": 100.0,
+      "totalListed": 2242,
+      "livingListed": 2241,
+      "eligible18Plus": 1607,
+      "male": 1179,
+      "female": 1062,
+      "femalePct": 47.39,
+      "ageCohorts": {
+        "18-24": 438,
+        "25-34": 474,
+        "35-44": 256,
+        "45-54": 233,
+        "55-64": 87,
+        "65+": 119
+      },
+      "mobility": {
+        "onIsland": 1370,
+        "inMale": 565,
+        "inResort": 100,
+        "inOtherIsland": 200,
+        "abroad": 6,
+        "offIslandPct": 38.87
+      }
+    },
+    "rank2011": 20
+  },
+  {
+    "code": "M",
+    "slug": "m",
+    "order": 12,
+    "name": "Meemu",
+    "officialName": "Mulakatholhu",
+    "dhivehiName": "މ. މުލަކަތޮޅު",
+    "capital": "Muli",
+    "region": "Central",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "bbox": [
+      73.3443,
+      2.7008,
+      73.7192,
+      3.1938
+    ],
+    "center": [
+      73.5317,
+      2.9473
+    ],
+    "islandCount": 8,
+    "inhabitedCount2011": 8,
+    "constituencies": [
+      "K01",
+      "K02"
+    ],
+    "largestIsland": {
+      "slug": "m-mulah",
+      "name": "Mulah",
+      "voters2011": 224
+    },
+    "metrics2011": {
+      "registeredVoters": 871,
+      "nationalSharePct": 1.89,
+      "male": 530,
+      "female": 341,
+      "femalePct": 39.15,
+      "youthCount": 414,
+      "youthPct": 47.53,
+      "nationalCouncilCount": 13,
+      "householdsCount": 438,
+      "avgVotersPerHousehold": 1.99,
+      "votingOnHomeIsland": 743,
+      "votingInMale": 110,
+      "votingOtherIsland": 18,
+      "homeRetentionPct": 85.3,
+      "maleOutflowPct": 12.63,
+      "ballotsHostedHere": 766,
+      "netBallotBalance": -105
+    },
+    "metrics2008": {
+      "islandsCovered": 8,
+      "islandsTotal": 8,
+      "coveragePct": 100.0,
+      "totalListed": 6022,
+      "livingListed": 6001,
+      "eligible18Plus": 4493,
+      "male": 3071,
+      "female": 2922,
+      "femalePct": 48.76,
+      "ageCohorts": {
+        "18-24": 1218,
+        "25-34": 1126,
+        "35-44": 845,
+        "45-54": 667,
+        "55-64": 233,
+        "65+": 404
+      },
+      "mobility": {
+        "onIsland": 4406,
+        "inMale": 864,
+        "inResort": 149,
+        "inOtherIsland": 570,
+        "abroad": 12,
+        "offIslandPct": 26.58
+      }
+    },
+    "rank2011": 17
+  },
+  {
+    "code": "F",
+    "slug": "f",
+    "order": 13,
+    "name": "Faafu",
+    "officialName": "Nilandhe Atholhu Uthuruburi",
+    "dhivehiName": "ފ. ނިލަންދެއަތޮޅު އުތުރުބުރި",
+    "capital": "Nilandhoo",
+    "region": "Central",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "bbox": [
+      72.8099,
+      2.9761,
+      73.0815,
+      3.35
+    ],
+    "center": [
+      72.9457,
+      3.1631
+    ],
+    "islandCount": 5,
+    "inhabitedCount2011": 5,
+    "constituencies": [
+      "L01",
+      "L02"
+    ],
+    "largestIsland": {
+      "slug": "f-bilehdhoo",
+      "name": "Bilehdhoo",
+      "voters2011": 199
+    },
+    "metrics2011": {
+      "registeredVoters": 501,
+      "nationalSharePct": 1.09,
+      "male": 295,
+      "female": 206,
+      "femalePct": 41.12,
+      "youthCount": 242,
+      "youthPct": 48.3,
+      "nationalCouncilCount": 6,
+      "householdsCount": 246,
+      "avgVotersPerHousehold": 2.04,
+      "votingOnHomeIsland": 461,
+      "votingInMale": 25,
+      "votingOtherIsland": 15,
+      "homeRetentionPct": 92.02,
+      "maleOutflowPct": 4.99,
+      "ballotsHostedHere": 478,
+      "netBallotBalance": -23
+    },
+    "metrics2008": {
+      "islandsCovered": 5,
+      "islandsTotal": 5,
+      "coveragePct": 100.0,
+      "totalListed": 4829,
+      "livingListed": 4822,
+      "eligible18Plus": 2970,
+      "male": 2457,
+      "female": 2365,
+      "femalePct": 49.05,
+      "ageCohorts": {
+        "18-24": 936,
+        "25-34": 787,
+        "35-44": 502,
+        "45-54": 394,
+        "55-64": 150,
+        "65+": 201
+      },
+      "mobility": {
+        "onIsland": 3852,
+        "inMale": 695,
+        "inResort": 63,
+        "inOtherIsland": 208,
+        "abroad": 4,
+        "offIslandPct": 20.12
+      }
+    },
+    "rank2011": 19
+  },
+  {
+    "code": "Dh",
+    "slug": "dh",
+    "order": 14,
+    "name": "Dhaalu",
+    "officialName": "Nilandhe Atholhu Dhekunuburi",
+    "dhivehiName": "ދ. ނިލަންދެއަތޮޅު ދެކުނުބުރި",
+    "capital": "Kudahuvadhoo",
+    "region": "Central",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "bbox": [
+      72.7667,
+      2.5912,
+      73.1003,
+      3.0784
+    ],
+    "center": [
+      72.9335,
+      2.8348
+    ],
+    "islandCount": 8,
+    "inhabitedCount2011": 8,
+    "constituencies": [
+      "M01",
+      "M02"
+    ],
+    "largestIsland": {
+      "slug": "dh-kudahuvadhoo",
+      "name": "Kudahuvadhoo",
+      "voters2011": 332
+    },
+    "metrics2011": {
+      "registeredVoters": 813,
+      "nationalSharePct": 1.76,
+      "male": 481,
+      "female": 332,
+      "femalePct": 40.84,
+      "youthCount": 408,
+      "youthPct": 50.18,
+      "nationalCouncilCount": 15,
+      "householdsCount": 406,
+      "avgVotersPerHousehold": 2.0,
+      "votingOnHomeIsland": 662,
+      "votingInMale": 118,
+      "votingOtherIsland": 33,
+      "homeRetentionPct": 81.43,
+      "maleOutflowPct": 14.51,
+      "ballotsHostedHere": 727,
+      "netBallotBalance": -86
+    },
+    "metrics2008": {
+      "islandsCovered": 8,
+      "islandsTotal": 8,
+      "coveragePct": 100.0,
+      "totalListed": 7006,
+      "livingListed": 6967,
+      "eligible18Plus": 4706,
+      "male": 3587,
+      "female": 3378,
+      "femalePct": 48.5,
+      "ageCohorts": {
+        "18-24": 1353,
+        "25-34": 1206,
+        "35-44": 917,
+        "45-54": 637,
+        "55-64": 233,
+        "65+": 360
+      },
+      "mobility": {
+        "onIsland": 5079,
+        "inMale": 1021,
+        "inResort": 129,
+        "inOtherIsland": 728,
+        "abroad": 10,
+        "offIslandPct": 27.1
+      }
+    },
+    "rank2011": 18
+  },
+  {
+    "code": "Th",
+    "slug": "th",
+    "order": 15,
+    "name": "Thaa",
+    "officialName": "Kolhumadulu",
+    "dhivehiName": "ތ. ކޮޅުމަޑުލު",
+    "capital": "Veymandoo",
+    "region": "South Central",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "bbox": [
+      72.8368,
+      2.0878,
+      73.4346,
+      2.6387
+    ],
+    "center": [
+      73.1357,
+      2.3633
+    ],
+    "islandCount": 13,
+    "inhabitedCount2011": 13,
+    "constituencies": [
+      "N01",
+      "N02",
+      "N03"
+    ],
+    "largestIsland": {
+      "slug": "th-thimarafushi",
+      "name": "Thimarafushi",
+      "voters2011": 367
+    },
+    "metrics2011": {
+      "registeredVoters": 2111,
+      "nationalSharePct": 4.58,
+      "male": 1205,
+      "female": 906,
+      "femalePct": 42.92,
+      "youthCount": 1034,
+      "youthPct": 48.98,
+      "nationalCouncilCount": 26,
+      "householdsCount": 1038,
+      "avgVotersPerHousehold": 2.03,
+      "votingOnHomeIsland": 1712,
+      "votingInMale": 368,
+      "votingOtherIsland": 31,
+      "homeRetentionPct": 81.1,
+      "maleOutflowPct": 17.43,
+      "ballotsHostedHere": 1738,
+      "netBallotBalance": -373
+    },
+    "metrics2008": {
+      "islandsCovered": 12,
+      "islandsTotal": 13,
+      "coveragePct": 92.3,
+      "totalListed": 12107,
+      "livingListed": 12016,
+      "eligible18Plus": 8336,
+      "male": 6128,
+      "female": 5887,
+      "femalePct": 49.0,
+      "ageCohorts": {
+        "18-24": 2431,
+        "25-34": 2229,
+        "35-44": 1438,
+        "45-54": 1135,
+        "55-64": 420,
+        "65+": 683
+      },
+      "mobility": {
+        "onIsland": 7636,
+        "inMale": 2975,
+        "inResort": 26,
+        "inOtherIsland": 1342,
+        "abroad": 37,
+        "offIslandPct": 36.45
+      }
+    },
+    "rank2011": 10
+  },
+  {
+    "code": "L",
+    "slug": "l",
+    "order": 16,
+    "name": "Laamu",
+    "officialName": "Hadhdhunmathi",
+    "dhivehiName": "ލ. ހައްދުންމަތި",
+    "capital": "Fonadhoo",
+    "region": "South Central",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "bbox": [
+      73.1634,
+      1.7039,
+      73.6485,
+      2.1991
+    ],
+    "center": [
+      73.4059,
+      1.9515
+    ],
+    "islandCount": 12,
+    "inhabitedCount2011": 12,
+    "constituencies": [
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "Q03"
+    ],
+    "largestIsland": {
+      "slug": "l-gan",
+      "name": "Gan",
+      "voters2011": 722
+    },
+    "metrics2011": {
+      "registeredVoters": 2280,
+      "nationalSharePct": 4.95,
+      "male": 1285,
+      "female": 995,
+      "femalePct": 43.64,
+      "youthCount": 1239,
+      "youthPct": 54.34,
+      "nationalCouncilCount": 43,
+      "householdsCount": 1100,
+      "avgVotersPerHousehold": 2.07,
+      "votingOnHomeIsland": 2049,
+      "votingInMale": 179,
+      "votingOtherIsland": 52,
+      "homeRetentionPct": 89.87,
+      "maleOutflowPct": 7.85,
+      "ballotsHostedHere": 2098,
+      "netBallotBalance": -182
+    },
+    "metrics2008": {
+      "islandsCovered": 11,
+      "islandsTotal": 12,
+      "coveragePct": 91.7,
+      "totalListed": 14716,
+      "livingListed": 14608,
+      "eligible18Plus": 9373,
+      "male": 7553,
+      "female": 7049,
+      "femalePct": 48.27,
+      "ageCohorts": {
+        "18-24": 2837,
+        "25-34": 2586,
+        "35-44": 1530,
+        "45-54": 1119,
+        "55-64": 498,
+        "65+": 803
+      },
+      "mobility": {
+        "onIsland": 12041,
+        "inMale": 1559,
+        "inResort": 45,
+        "inOtherIsland": 917,
+        "abroad": 46,
+        "offIslandPct": 17.57
+      }
+    },
+    "rank2011": 8
+  },
+  {
+    "code": "GA",
+    "slug": "ga",
+    "order": 17,
+    "name": "Gaafu Alifu",
+    "officialName": "Huvadhu Atholhu Uthuruburi",
+    "dhivehiName": "ގއ. ހުވަދުއަތޮޅު އުތުރުބުރި",
+    "capital": "Vilingili",
+    "region": "Upper South",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "bbox": [
+      73.1049,
+      0.2778,
+      73.6481,
+      0.9172
+    ],
+    "center": [
+      73.3765,
+      0.5975
+    ],
+    "islandCount": 10,
+    "inhabitedCount2011": 10,
+    "constituencies": [
+      "P01",
+      "P02",
+      "P03"
+    ],
+    "largestIsland": {
+      "slug": "ga-vilingili",
+      "name": "Vilingili",
+      "voters2011": 581
+    },
+    "metrics2011": {
+      "registeredVoters": 2376,
+      "nationalSharePct": 5.15,
+      "male": 1316,
+      "female": 1060,
+      "femalePct": 44.61,
+      "youthCount": 1367,
+      "youthPct": 57.53,
+      "nationalCouncilCount": 53,
+      "householdsCount": 1031,
+      "avgVotersPerHousehold": 2.3,
+      "votingOnHomeIsland": 1809,
+      "votingInMale": 537,
+      "votingOtherIsland": 30,
+      "homeRetentionPct": 76.14,
+      "maleOutflowPct": 22.6,
+      "ballotsHostedHere": 1851,
+      "netBallotBalance": -525
+    },
+    "metrics2008": {
+      "islandsCovered": 9,
+      "islandsTotal": 10,
+      "coveragePct": 90.0,
+      "totalListed": 7762,
+      "livingListed": 7566,
+      "eligible18Plus": 5667,
+      "male": 3898,
+      "female": 3645,
+      "femalePct": 48.32,
+      "ageCohorts": {
+        "18-24": 1616,
+        "25-34": 1623,
+        "35-44": 874,
+        "45-54": 738,
+        "55-64": 348,
+        "65+": 468
+      },
+      "mobility": {
+        "onIsland": 5623,
+        "inMale": 1429,
+        "inResort": 70,
+        "inOtherIsland": 422,
+        "abroad": 22,
+        "offIslandPct": 25.68
+      }
+    },
+    "rank2011": 6
+  },
+  {
+    "code": "GDh",
+    "slug": "gdh",
+    "order": 18,
+    "name": "Gaafu Dhaalu",
+    "officialName": "Huvadhu Atholhu Dhekunuburi",
+    "dhivehiName": "ގދ. ހުވަދުއަތޮޅު ދެކުނުބުރި",
+    "capital": "Thinadhoo",
+    "region": "Upper South",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "bbox": [
+      72.9166,
+      0.119,
+      73.5383,
+      0.6103
+    ],
+    "center": [
+      73.2275,
+      0.3647
+    ],
+    "islandCount": 9,
+    "inhabitedCount2011": 9,
+    "constituencies": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04"
+    ],
+    "largestIsland": {
+      "slug": "gdh-thinadhoo",
+      "name": "Thinadhoo",
+      "voters2011": 1426
+    },
+    "metrics2011": {
+      "registeredVoters": 3927,
+      "nationalSharePct": 8.52,
+      "male": 2151,
+      "female": 1776,
+      "femalePct": 45.23,
+      "youthCount": 1874,
+      "youthPct": 47.72,
+      "nationalCouncilCount": 68,
+      "householdsCount": 1726,
+      "avgVotersPerHousehold": 2.28,
+      "votingOnHomeIsland": 3082,
+      "votingInMale": 777,
+      "votingOtherIsland": 68,
+      "homeRetentionPct": 78.48,
+      "maleOutflowPct": 19.79,
+      "ballotsHostedHere": 3140,
+      "netBallotBalance": -787
+    },
+    "metrics2008": {
+      "islandsCovered": 9,
+      "islandsTotal": 9,
+      "coveragePct": 100.0,
+      "totalListed": 18235,
+      "livingListed": 17696,
+      "eligible18Plus": 11764,
+      "male": 9057,
+      "female": 8639,
+      "femalePct": 48.82,
+      "ageCohorts": {
+        "18-24": 3346,
+        "25-34": 3272,
+        "35-44": 1936,
+        "45-54": 1352,
+        "55-64": 782,
+        "65+": 1076
+      },
+      "mobility": {
+        "onIsland": 12471,
+        "inMale": 4538,
+        "inResort": 86,
+        "inOtherIsland": 581,
+        "abroad": 20,
+        "offIslandPct": 29.53
+      }
+    },
+    "rank2011": 3
+  },
+  {
+    "code": "Gn",
+    "slug": "gn",
+    "order": 19,
+    "name": "Gnaviyani",
+    "officialName": "Fuvahmulah",
+    "dhivehiName": "ޏ. ފުވައްމުލައް",
+    "capital": "Fuvahmulah",
+    "region": "South",
+    "provinceCode": "DP",
+    "provinceName": "Dhekunu / Fuvahmulah",
+    "bbox": [
+      73.3455,
+      -0.3805,
+      73.5055,
+      -0.2205
+    ],
+    "center": [
+      73.4255,
+      -0.3005
+    ],
+    "islandCount": 1,
+    "inhabitedCount2011": 1,
+    "constituencies": [
+      "R01",
+      "R02",
+      "R03"
+    ],
+    "largestIsland": {
+      "slug": "gn-fuvahmulah",
+      "name": "Fuvahmulah",
+      "voters2011": 1931
+    },
+    "metrics2011": {
+      "registeredVoters": 1931,
+      "nationalSharePct": 4.19,
+      "male": 1080,
+      "female": 851,
+      "femalePct": 44.07,
+      "youthCount": 1013,
+      "youthPct": 52.46,
+      "nationalCouncilCount": 43,
+      "householdsCount": 940,
+      "avgVotersPerHousehold": 2.05,
+      "votingOnHomeIsland": 1588,
+      "votingInMale": 267,
+      "votingOtherIsland": 76,
+      "homeRetentionPct": 82.24,
+      "maleOutflowPct": 13.83,
+      "ballotsHostedHere": 1600,
+      "netBallotBalance": -331
+    },
+    "metrics2008": {
+      "islandsCovered": 1,
+      "islandsTotal": 1,
+      "coveragePct": 100.0,
+      "totalListed": 10462,
+      "livingListed": 10450,
+      "eligible18Plus": 6912,
+      "male": 5335,
+      "female": 5114,
+      "femalePct": 48.94,
+      "ageCohorts": {
+        "18-24": 1992,
+        "25-34": 1908,
+        "35-44": 1140,
+        "45-54": 864,
+        "55-64": 429,
+        "65+": 579
+      },
+      "mobility": {
+        "onIsland": 10450,
+        "inMale": 0,
+        "inResort": 0,
+        "inOtherIsland": 0,
+        "abroad": 0,
+        "offIslandPct": 0.0
+      }
+    },
+    "rank2011": 13
+  },
+  {
+    "code": "S",
+    "slug": "s",
+    "order": 20,
+    "name": "Seenu",
+    "officialName": "Addu Atholhu",
+    "dhivehiName": "ސ. އައްޑޫ އަތޮޅު",
+    "capital": "Hithadhoo",
+    "region": "South",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "bbox": [
+      73.008,
+      -0.7619,
+      73.3119,
+      -0.4989
+    ],
+    "center": [
+      73.1599,
+      -0.6304
+    ],
+    "islandCount": 6,
+    "inhabitedCount2011": 6,
+    "constituencies": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "largestIsland": {
+      "slug": "s-hithadhoo",
+      "name": "Hithadhoo",
+      "voters2011": 2246
+    },
+    "metrics2011": {
+      "registeredVoters": 5206,
+      "nationalSharePct": 11.29,
+      "male": 2837,
+      "female": 2369,
+      "femalePct": 45.51,
+      "youthCount": 2138,
+      "youthPct": 41.07,
+      "nationalCouncilCount": 95,
+      "householdsCount": 2207,
+      "avgVotersPerHousehold": 2.36,
+      "votingOnHomeIsland": 4517,
+      "votingInMale": 621,
+      "votingOtherIsland": 68,
+      "homeRetentionPct": 86.77,
+      "maleOutflowPct": 11.93,
+      "ballotsHostedHere": 4546,
+      "netBallotBalance": -660
+    },
+    "metrics2008": {
+      "islandsCovered": 5,
+      "islandsTotal": 6,
+      "coveragePct": 83.3,
+      "totalListed": 19444,
+      "livingListed": 19377,
+      "eligible18Plus": 13467,
+      "male": 10031,
+      "female": 9344,
+      "femalePct": 48.23,
+      "ageCohorts": {
+        "18-24": 3292,
+        "25-34": 3562,
+        "35-44": 2926,
+        "45-54": 1662,
+        "55-64": 822,
+        "65+": 1203
+      },
+      "mobility": {
+        "onIsland": 14935,
+        "inMale": 3157,
+        "inResort": 655,
+        "inOtherIsland": 434,
+        "abroad": 196,
+        "offIslandPct": 22.92
+      }
+    },
+    "rank2011": 2
+  }
+]

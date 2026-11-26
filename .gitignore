@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+# Strictly exclude any raw Excel voter registries from ever entering git or web builds
+*.xls
+*.xlsx
+*.accdb

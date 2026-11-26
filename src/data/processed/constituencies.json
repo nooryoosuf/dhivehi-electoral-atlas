@@ -1,0 +1,2242 @@
+[
+  {
+    "code": "0",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 1,
+    "male": 1,
+    "female": 0,
+    "femalePct": 0.0,
+    "youth": 1,
+    "youthPct": 100.0,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 1
+      }
+    ]
+  },
+  {
+    "code": "A01",
+    "atollCode": "HA",
+    "atollName": "Haa Alifu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 547,
+    "male": 329,
+    "female": 218,
+    "femalePct": 39.85,
+    "youth": 204,
+    "youthPct": 37.29,
+    "islands": [
+      {
+        "slug": "ha-hoarafushi",
+        "name": "HA. Hoarafushi",
+        "voters": 395
+      },
+      {
+        "slug": "ha-thuraakunu",
+        "name": "HA. Thuraakunu",
+        "voters": 129
+      },
+      {
+        "slug": "ha-uligan",
+        "name": "HA. Uligamu",
+        "voters": 23
+      }
+    ]
+  },
+  {
+    "code": "A02",
+    "atollCode": "HA",
+    "atollName": "Haa Alifu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 602,
+    "male": 322,
+    "female": 280,
+    "femalePct": 46.51,
+    "youth": 292,
+    "youthPct": 48.5,
+    "islands": [
+      {
+        "slug": "ha-ihavandhoo",
+        "name": "HA. Ihavandhoo",
+        "voters": 554
+      },
+      {
+        "slug": "ha-maarandhoo",
+        "name": "HA. Maarandhoo",
+        "voters": 29
+      },
+      {
+        "slug": "ha-molhadhoo",
+        "name": "HA. Molhadhoo",
+        "voters": 19
+      }
+    ]
+  },
+  {
+    "code": "A03",
+    "atollCode": "HA",
+    "atollName": "Haa Alifu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 461,
+    "male": 262,
+    "female": 199,
+    "femalePct": 43.17,
+    "youth": 231,
+    "youthPct": 50.11,
+    "islands": [
+      {
+        "slug": "ha-thakandhoo",
+        "name": "HA. Thakandhoo",
+        "voters": 176
+      },
+      {
+        "slug": "ha-baarah",
+        "name": "HA. Baarah",
+        "voters": 139
+      },
+      {
+        "slug": "ha-muraidhoo",
+        "name": "HA. Muraidhoo",
+        "voters": 90
+      },
+      {
+        "slug": "ha-utheemu",
+        "name": "HA. Utheemu",
+        "voters": 56
+      }
+    ]
+  },
+  {
+    "code": "A04",
+    "atollCode": "HA",
+    "atollName": "Haa Alifu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 463,
+    "male": 302,
+    "female": 161,
+    "femalePct": 34.77,
+    "youth": 238,
+    "youthPct": 51.4,
+    "islands": [
+      {
+        "slug": "ha-dhidhdhoo",
+        "name": "HA. Dhidhdhoo",
+        "voters": 463
+      }
+    ]
+  },
+  {
+    "code": "A05",
+    "atollCode": "HA",
+    "atollName": "Haa Alifu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 461,
+    "male": 268,
+    "female": 193,
+    "femalePct": 41.87,
+    "youth": 207,
+    "youthPct": 44.9,
+    "islands": [
+      {
+        "slug": "ha-kelaa",
+        "name": "HA. Kelaa",
+        "voters": 314
+      },
+      {
+        "slug": "ha-vashafaru",
+        "name": "HA. Vashafaru",
+        "voters": 85
+      },
+      {
+        "slug": "ha-filladhoo",
+        "name": "HA. Filladhoo",
+        "voters": 62
+      }
+    ]
+  },
+  {
+    "code": "B01",
+    "atollCode": "HDh",
+    "atollName": "Haa Dhaalu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 599,
+    "male": 345,
+    "female": 254,
+    "femalePct": 42.4,
+    "youth": 294,
+    "youthPct": 49.08,
+    "islands": [
+      {
+        "slug": "hdh-hanimaadhoo",
+        "name": "HDh. Hanimaadhoo",
+        "voters": 208
+      },
+      {
+        "slug": "hdh-nellaidhoo",
+        "name": "HDh. Nellaidhoo",
+        "voters": 188
+      },
+      {
+        "slug": "hdh-naivaadhoo",
+        "name": "HDh. Naivaadhoo",
+        "voters": 113
+      },
+      {
+        "slug": "hdh-finey",
+        "name": "HDh. Finey",
+        "voters": 82
+      },
+      {
+        "slug": "hdh-hirimaradhoo",
+        "name": "HDh. Hirimaradhoo",
+        "voters": 8
+      }
+    ]
+  },
+  {
+    "code": "B02",
+    "atollCode": "HDh",
+    "atollName": "Haa Dhaalu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 575,
+    "male": 371,
+    "female": 204,
+    "femalePct": 35.48,
+    "youth": 303,
+    "youthPct": 52.7,
+    "islands": [
+      {
+        "slug": "hdh-nolhivaram",
+        "name": "HDh. Nolhivaram",
+        "voters": 179
+      },
+      {
+        "slug": "hdh-kumundhoo",
+        "name": "HDh. Kumundhoo",
+        "voters": 155
+      },
+      {
+        "slug": "hdh-kurinbi",
+        "name": "HDh. Kurinbi",
+        "voters": 99
+      },
+      {
+        "slug": "hdh-maavaidhoo",
+        "name": "HDh. Maavaidhoo",
+        "voters": 72
+      },
+      {
+        "slug": "hdh-nolhivaranfaru",
+        "name": "HDh. Nolhivaranfaru",
+        "voters": 35
+      },
+      {
+        "slug": "hdh-kunburudhoo",
+        "name": "HDh. Kunburudhoo",
+        "voters": 27
+      },
+      {
+        "slug": "hdh-faridhoo",
+        "name": "HDh. Faridhoo",
+        "voters": 8
+      }
+    ]
+  },
+  {
+    "code": "B03",
+    "atollCode": "HDh",
+    "atollName": "Haa Dhaalu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 507,
+    "male": 317,
+    "female": 190,
+    "femalePct": 37.48,
+    "youth": 284,
+    "youthPct": 56.02,
+    "islands": [
+      {
+        "slug": "hdh-vaikaradhoo",
+        "name": "HDh. Vaikaradhoo",
+        "voters": 211
+      },
+      {
+        "slug": "hdh-neykurendhoo",
+        "name": "HDh. Neykurendhoo",
+        "voters": 153
+      },
+      {
+        "slug": "hdh-makunudhoo",
+        "name": "HDh. Makunudhoo",
+        "voters": 143
+      }
+    ]
+  },
+  {
+    "code": "B04",
+    "atollCode": "HDh",
+    "atollName": "Haa Dhaalu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 261,
+    "male": 188,
+    "female": 73,
+    "femalePct": 27.97,
+    "youth": 137,
+    "youthPct": 52.49,
+    "islands": [
+      {
+        "slug": "hdh-kulhudhuffushi",
+        "name": "HDh. Kulhudhuffushi",
+        "voters": 261
+      }
+    ]
+  },
+  {
+    "code": "B05",
+    "atollCode": "HDh",
+    "atollName": "Haa Dhaalu",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 498,
+    "male": 309,
+    "female": 189,
+    "femalePct": 37.95,
+    "youth": 248,
+    "youthPct": 49.8,
+    "islands": [
+      {
+        "slug": "hdh-kulhudhuffushi",
+        "name": "HDh. Kulhudhuffushi",
+        "voters": 498
+      }
+    ]
+  },
+  {
+    "code": "C01",
+    "atollCode": "Sh",
+    "atollName": "Shaviyani",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 506,
+    "male": 322,
+    "female": 184,
+    "femalePct": 36.36,
+    "youth": 329,
+    "youthPct": 65.02,
+    "islands": [
+      {
+        "slug": "sh-kanditheemu",
+        "name": "Sh. Kanditheemu",
+        "voters": 191
+      },
+      {
+        "slug": "sh-feydhoo",
+        "name": "Sh. Feydhoo",
+        "voters": 101
+      },
+      {
+        "slug": "sh-bilehfahi",
+        "name": "Sh. Bilehfahi",
+        "voters": 88
+      },
+      {
+        "slug": "sh-goidhoo",
+        "name": "Sh. Goidhoo",
+        "voters": 67
+      },
+      {
+        "slug": "sh-noomaraa",
+        "name": "Sh. Noomaraa",
+        "voters": 59
+      }
+    ]
+  },
+  {
+    "code": "C02",
+    "atollCode": "Sh",
+    "atollName": "Shaviyani",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 903,
+    "male": 413,
+    "female": 490,
+    "femalePct": 54.26,
+    "youth": 476,
+    "youthPct": 52.71,
+    "islands": [
+      {
+        "slug": "sh-milandhoo",
+        "name": "Sh. Milandhoo",
+        "voters": 757
+      },
+      {
+        "slug": "sh-feevah",
+        "name": "Sh. Feevah",
+        "voters": 98
+      },
+      {
+        "slug": "sh-narudhoo",
+        "name": "Sh. Narudhoo",
+        "voters": 48
+      }
+    ]
+  },
+  {
+    "code": "C03",
+    "atollCode": "Sh",
+    "atollName": "Shaviyani",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 389,
+    "male": 224,
+    "female": 165,
+    "femalePct": 42.42,
+    "youth": 187,
+    "youthPct": 48.07,
+    "islands": [
+      {
+        "slug": "sh-foakaidhoo",
+        "name": "Sh. Foakaidhoo",
+        "voters": 183
+      },
+      {
+        "slug": "sh-komandoo",
+        "name": "Sh. Komandoo",
+        "voters": 156
+      },
+      {
+        "slug": "sh-maroshi",
+        "name": "Sh. Maroshi",
+        "voters": 50
+      }
+    ]
+  },
+  {
+    "code": "C04",
+    "atollCode": "Sh",
+    "atollName": "Shaviyani",
+    "provinceCode": "MAUP",
+    "provinceName": "Mathi-Uthuru (Upper North Province)",
+    "voters": 546,
+    "male": 328,
+    "female": 218,
+    "femalePct": 39.93,
+    "youth": 295,
+    "youthPct": 54.03,
+    "islands": [
+      {
+        "slug": "sh-maaungoodhoo",
+        "name": "Sh. Maaungoodhoo",
+        "voters": 211
+      },
+      {
+        "slug": "sh-funadhoo",
+        "name": "Sh. Funadhoo",
+        "voters": 194
+      },
+      {
+        "slug": "sh-lhaimagu",
+        "name": "Sh. Lhaimagu",
+        "voters": 141
+      }
+    ]
+  },
+  {
+    "code": "D01",
+    "atollCode": "N",
+    "atollName": "Noonu",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 560,
+    "male": 334,
+    "female": 226,
+    "femalePct": 40.36,
+    "youth": 306,
+    "youthPct": 54.64,
+    "islands": [
+      {
+        "slug": "n-landhoo",
+        "name": "N. Landhoo",
+        "voters": 160
+      },
+      {
+        "slug": "n-kendhikulhudhoo",
+        "name": "N. Kendhikulhudhoo",
+        "voters": 131
+      },
+      {
+        "slug": "n-kudafari",
+        "name": "N. Kudafari",
+        "voters": 128
+      },
+      {
+        "slug": "n-maalhendhoo",
+        "name": "N. Maalhendhoo",
+        "voters": 126
+      },
+      {
+        "slug": "n-henbadhoo",
+        "name": "N. Henbadhoo",
+        "voters": 15
+      }
+    ]
+  },
+  {
+    "code": "D02",
+    "atollCode": "N",
+    "atollName": "Noonu",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 887,
+    "male": 522,
+    "female": 365,
+    "femalePct": 41.15,
+    "youth": 452,
+    "youthPct": 50.96,
+    "islands": [
+      {
+        "slug": "n-manadhoo",
+        "name": "N. Manadhoo",
+        "voters": 280
+      },
+      {
+        "slug": "n-miladhoo",
+        "name": "N. Miladhoo",
+        "voters": 215
+      },
+      {
+        "slug": "n-maafaru",
+        "name": "N. Maafaru",
+        "voters": 189
+      },
+      {
+        "slug": "n-lhohi",
+        "name": "N. Lhohi",
+        "voters": 135
+      },
+      {
+        "slug": "n-magoodhoo",
+        "name": "N. Magoodhoo",
+        "voters": 68
+      }
+    ]
+  },
+  {
+    "code": "D03",
+    "atollCode": "N",
+    "atollName": "Noonu",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 793,
+    "male": 500,
+    "female": 293,
+    "femalePct": 36.95,
+    "youth": 464,
+    "youthPct": 58.51,
+    "islands": [
+      {
+        "slug": "n-velidhoo",
+        "name": "N. Velidhoo",
+        "voters": 494
+      },
+      {
+        "slug": "n-holhudhoo",
+        "name": "N. Holhudhoo",
+        "voters": 202
+      },
+      {
+        "slug": "n-fodhdhoo",
+        "name": "N. Fodhdhoo",
+        "voters": 97
+      }
+    ]
+  },
+  {
+    "code": "E01",
+    "atollCode": "R",
+    "atollName": "Raa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 430,
+    "male": 270,
+    "female": 160,
+    "femalePct": 37.21,
+    "youth": 219,
+    "youthPct": 50.93,
+    "islands": [
+      {
+        "slug": "r-alifushi",
+        "name": "R. Alifushi",
+        "voters": 242
+      },
+      {
+        "slug": "r-rasgetheemu",
+        "name": "R. Rasgetheemu",
+        "voters": 89
+      },
+      {
+        "slug": "r-vaadhoo",
+        "name": "R. Vaadhoo",
+        "voters": 66
+      },
+      {
+        "slug": "r-angolhitheemu",
+        "name": "R. Angolhitheemu",
+        "voters": 33
+      }
+    ]
+  },
+  {
+    "code": "E02",
+    "atollCode": "R",
+    "atollName": "Raa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 460,
+    "male": 303,
+    "female": 157,
+    "femalePct": 34.13,
+    "youth": 260,
+    "youthPct": 56.52,
+    "islands": [
+      {
+        "slug": "r-ungoofaaru",
+        "name": "R. Ungoofaaru",
+        "voters": 186
+      },
+      {
+        "slug": "r-hulhudhuffaaru",
+        "name": "R. Hulhudhuffaaru",
+        "voters": 144
+      },
+      {
+        "slug": "r-maakurathu",
+        "name": "R. Maakurathu",
+        "voters": 130
+      }
+    ]
+  },
+  {
+    "code": "E03",
+    "atollCode": "R",
+    "atollName": "Raa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 291,
+    "male": 198,
+    "female": 93,
+    "femalePct": 31.96,
+    "youth": 198,
+    "youthPct": 68.04,
+    "islands": [
+      {
+        "slug": "r-dhuvaafaru",
+        "name": "R. Dhuvaafaru",
+        "voters": 289
+      },
+      {
+        "slug": "r-kandholhudhoo",
+        "name": "R. Kandholhudhoo",
+        "voters": 2
+      }
+    ]
+  },
+  {
+    "code": "E04",
+    "atollCode": "R",
+    "atollName": "Raa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 493,
+    "male": 296,
+    "female": 197,
+    "femalePct": 39.96,
+    "youth": 293,
+    "youthPct": 59.43,
+    "islands": [
+      {
+        "slug": "r-inguraidhoo",
+        "name": "R. Inguraidhoo",
+        "voters": 181
+      },
+      {
+        "slug": "r-rasmaadhoo",
+        "name": "R. Rasmaadhoo",
+        "voters": 128
+      },
+      {
+        "slug": "r-innamaadhoo",
+        "name": "R. Innamaadhoo",
+        "voters": 117
+      },
+      {
+        "slug": "r-fainu",
+        "name": "R. Fainu",
+        "voters": 40
+      },
+      {
+        "slug": "r-kinolhas",
+        "name": "R. Kinolhas",
+        "voters": 27
+      }
+    ]
+  },
+  {
+    "code": "E05",
+    "atollCode": "R",
+    "atollName": "Raa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 416,
+    "male": 267,
+    "female": 149,
+    "femalePct": 35.82,
+    "youth": 226,
+    "youthPct": 54.33,
+    "islands": [
+      {
+        "slug": "r-maduvvari",
+        "name": "R. Maduvvari",
+        "voters": 247
+      },
+      {
+        "slug": "r-meedhoo",
+        "name": "R. Meedhoo",
+        "voters": 169
+      }
+    ]
+  },
+  {
+    "code": "F01",
+    "atollCode": "B",
+    "atollName": "Baa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 625,
+    "male": 354,
+    "female": 271,
+    "femalePct": 43.36,
+    "youth": 332,
+    "youthPct": 53.12,
+    "islands": [
+      {
+        "slug": "b-thulhaadhoo",
+        "name": "B. Thulhaadhoo",
+        "voters": 406
+      },
+      {
+        "slug": "b-goidhoo",
+        "name": "B. Goidhoo",
+        "voters": 146
+      },
+      {
+        "slug": "b-fulhadhoo",
+        "name": "B. Fulhadhoo",
+        "voters": 47
+      },
+      {
+        "slug": "b-fehendhoo",
+        "name": "B. Fehendhoo",
+        "voters": 26
+      }
+    ]
+  },
+  {
+    "code": "F02",
+    "atollCode": "B",
+    "atollName": "Baa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 534,
+    "male": 298,
+    "female": 236,
+    "femalePct": 44.19,
+    "youth": 203,
+    "youthPct": 38.01,
+    "islands": [
+      {
+        "slug": "b-eydhafushi",
+        "name": "B. Eydhafushi",
+        "voters": 219
+      },
+      {
+        "slug": "b-hithaadhoo",
+        "name": "B. Hithaadhoo",
+        "voters": 207
+      },
+      {
+        "slug": "b-maalhos",
+        "name": "B. Maalhos",
+        "voters": 108
+      }
+    ]
+  },
+  {
+    "code": "F03",
+    "atollCode": "B",
+    "atollName": "Baa",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 557,
+    "male": 322,
+    "female": 235,
+    "femalePct": 42.19,
+    "youth": 305,
+    "youthPct": 54.76,
+    "islands": [
+      {
+        "slug": "b-kendhoo",
+        "name": "B. Kendhoo",
+        "voters": 139
+      },
+      {
+        "slug": "b-kamadhoo",
+        "name": "B. Kamadhoo",
+        "voters": 129
+      },
+      {
+        "slug": "b-dharavandhoo",
+        "name": "B. Dharavandhoo",
+        "voters": 114
+      },
+      {
+        "slug": "b-kudarikilu",
+        "name": "B. Kudarikilu",
+        "voters": 89
+      },
+      {
+        "slug": "b-dhonfan",
+        "name": "B. Dhonfanu",
+        "voters": 46
+      },
+      {
+        "slug": "b-kihaadhoo",
+        "name": "B. Kihaadhoo",
+        "voters": 40
+      }
+    ]
+  },
+  {
+    "code": "G01",
+    "atollCode": "Lh",
+    "atollName": "Lhaviyani",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 902,
+    "male": 519,
+    "female": 383,
+    "femalePct": 42.46,
+    "youth": 432,
+    "youthPct": 47.89,
+    "islands": [
+      {
+        "slug": "lh-hinnavaru",
+        "name": "Lh. Hinnavaru",
+        "voters": 902
+      }
+    ]
+  },
+  {
+    "code": "G02",
+    "atollCode": "Lh",
+    "atollName": "Lhaviyani",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 692,
+    "male": 469,
+    "female": 223,
+    "femalePct": 32.23,
+    "youth": 352,
+    "youthPct": 50.87,
+    "islands": [
+      {
+        "slug": "lh-naifaru",
+        "name": "Lh. Naifaru",
+        "voters": 692
+      }
+    ]
+  },
+  {
+    "code": "G03",
+    "atollCode": "Lh",
+    "atollName": "Lhaviyani",
+    "provinceCode": "UP",
+    "provinceName": "Uthuru (North Province)",
+    "voters": 418,
+    "male": 238,
+    "female": 180,
+    "femalePct": 43.06,
+    "youth": 208,
+    "youthPct": 49.76,
+    "islands": [
+      {
+        "slug": "lh-kurendhoo",
+        "name": "Lh. Kurendhoo",
+        "voters": 359
+      },
+      {
+        "slug": "lh-olhuvelifushi",
+        "name": "Lh. Olhuvelifushi",
+        "voters": 59
+      }
+    ]
+  },
+  {
+    "code": "H01",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 361,
+    "male": 233,
+    "female": 128,
+    "femalePct": 35.46,
+    "youth": 134,
+    "youthPct": 37.12,
+    "islands": [
+      {
+        "slug": "k-kaashidhoo",
+        "name": "K. Kaashidhoo",
+        "voters": 228
+      },
+      {
+        "slug": "k-gaafaru",
+        "name": "K. Gaafaru",
+        "voters": 133
+      }
+    ]
+  },
+  {
+    "code": "H02",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 421,
+    "male": 273,
+    "female": 148,
+    "femalePct": 35.15,
+    "youth": 215,
+    "youthPct": 51.07,
+    "islands": [
+      {
+        "slug": "k-dhiffushi",
+        "name": "K. Dhiffushi",
+        "voters": 143
+      },
+      {
+        "slug": "k-thulusdhoo",
+        "name": "K. Thulusdhoo",
+        "voters": 105
+      },
+      {
+        "slug": "k-hinmafushi",
+        "name": "K. Hinmafushi",
+        "voters": 102
+      },
+      {
+        "slug": "k-huraa",
+        "name": "K. Huraa",
+        "voters": 71
+      }
+    ]
+  },
+  {
+    "code": "H03",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 858,
+    "male": 482,
+    "female": 376,
+    "femalePct": 43.82,
+    "youth": 499,
+    "youthPct": 58.16,
+    "islands": [
+      {
+        "slug": "k-maafushi",
+        "name": "K. Maafushi",
+        "voters": 433
+      },
+      {
+        "slug": "k-guraidhoo",
+        "name": "K. Guraidhoo",
+        "voters": 358
+      },
+      {
+        "slug": "k-gulhi",
+        "name": "K. Gulhi",
+        "voters": 67
+      }
+    ]
+  },
+  {
+    "code": "I01",
+    "atollCode": "ADh",
+    "atollName": "Alifu Dhaalu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 436,
+    "male": 288,
+    "female": 148,
+    "femalePct": 33.94,
+    "youth": 232,
+    "youthPct": 53.21,
+    "islands": [
+      {
+        "slug": "adh-maamigili",
+        "name": "ADh. Maamigili",
+        "voters": 182
+      },
+      {
+        "slug": "adh-dhangethi",
+        "name": "ADh. Dhangethi",
+        "voters": 130
+      },
+      {
+        "slug": "adh-fenfushi",
+        "name": "ADh. Fenfushi",
+        "voters": 69
+      },
+      {
+        "slug": "adh-dhigurah",
+        "name": "ADh. Dhigurah",
+        "voters": 50
+      },
+      {
+        "slug": "adh-dhidhdhoo",
+        "name": "ADh. Dhidhdhoo",
+        "voters": 5
+      }
+    ]
+  },
+  {
+    "code": "I02",
+    "atollCode": "ADh",
+    "atollName": "Alifu Dhaalu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 444,
+    "male": 294,
+    "female": 150,
+    "femalePct": 33.78,
+    "youth": 254,
+    "youthPct": 57.21,
+    "islands": [
+      {
+        "slug": "adh-mahibadhoo",
+        "name": "ADh. Mahibadhoo",
+        "voters": 194
+      },
+      {
+        "slug": "adh-omadhoo",
+        "name": "ADh. Omadhoo",
+        "voters": 142
+      },
+      {
+        "slug": "adh-kunburudhoo",
+        "name": "ADh. Kunburudhoo",
+        "voters": 57
+      },
+      {
+        "slug": "adh-hangnaameedhoo",
+        "name": "ADh. Hangnaameedhoo",
+        "voters": 47
+      },
+      {
+        "slug": "adh-mandhoo",
+        "name": "ADh. Mandhoo",
+        "voters": 4
+      }
+    ]
+  },
+  {
+    "code": "J01",
+    "atollCode": "V",
+    "atollName": "Vaavu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 211,
+    "male": 135,
+    "female": 76,
+    "femalePct": 36.02,
+    "youth": 104,
+    "youthPct": 49.29,
+    "islands": [
+      {
+        "slug": "v-fulidhoo",
+        "name": "V. Fulidhoo",
+        "voters": 120
+      },
+      {
+        "slug": "v-felidhoo",
+        "name": "V. Felidhoo",
+        "voters": 49
+      },
+      {
+        "slug": "v-thinadhoo",
+        "name": "V. Thinadhoo",
+        "voters": 42
+      }
+    ]
+  },
+  {
+    "code": "J02",
+    "atollCode": "V",
+    "atollName": "Vaavu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 161,
+    "male": 97,
+    "female": 64,
+    "femalePct": 39.75,
+    "youth": 102,
+    "youthPct": 63.35,
+    "islands": [
+      {
+        "slug": "v-keyodhoo",
+        "name": "V. Keyodhoo",
+        "voters": 94
+      },
+      {
+        "slug": "v-rakeedhoo",
+        "name": "V. Rakeedhoo",
+        "voters": 67
+      }
+    ]
+  },
+  {
+    "code": "K01",
+    "atollCode": "M",
+    "atollName": "Meemu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 406,
+    "male": 256,
+    "female": 150,
+    "femalePct": 36.95,
+    "youth": 191,
+    "youthPct": 47.04,
+    "islands": [
+      {
+        "slug": "m-dhiggaru",
+        "name": "M. Dhiggaru",
+        "voters": 211
+      },
+      {
+        "slug": "m-muli",
+        "name": "M. Muli",
+        "voters": 87
+      },
+      {
+        "slug": "m-maduvvari",
+        "name": "M. Maduvvari",
+        "voters": 83
+      },
+      {
+        "slug": "m-veyvah",
+        "name": "M. Veyvah",
+        "voters": 16
+      },
+      {
+        "slug": "m-raiymandhoo",
+        "name": "M. Raiymandhoo",
+        "voters": 9
+      }
+    ]
+  },
+  {
+    "code": "K02",
+    "atollCode": "M",
+    "atollName": "Meemu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 465,
+    "male": 274,
+    "female": 191,
+    "femalePct": 41.08,
+    "youth": 223,
+    "youthPct": 47.96,
+    "islands": [
+      {
+        "slug": "m-mulah",
+        "name": "M. Mulah",
+        "voters": 224
+      },
+      {
+        "slug": "m-kolhufushi",
+        "name": "M. Kolhufushi",
+        "voters": 175
+      },
+      {
+        "slug": "m-naalaafushi",
+        "name": "M. Naalaafushi",
+        "voters": 66
+      }
+    ]
+  },
+  {
+    "code": "L01",
+    "atollCode": "F",
+    "atollName": "Faafu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 391,
+    "male": 225,
+    "female": 166,
+    "femalePct": 42.46,
+    "youth": 174,
+    "youthPct": 44.5,
+    "islands": [
+      {
+        "slug": "f-bilehdhoo",
+        "name": "F. Bilehdhoo",
+        "voters": 199
+      },
+      {
+        "slug": "f-magoodhoo",
+        "name": "F. Magoodhoo",
+        "voters": 146
+      },
+      {
+        "slug": "f-feeali",
+        "name": "F. Feeali",
+        "voters": 46
+      }
+    ]
+  },
+  {
+    "code": "L02",
+    "atollCode": "F",
+    "atollName": "Faafu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 110,
+    "male": 70,
+    "female": 40,
+    "femalePct": 36.36,
+    "youth": 68,
+    "youthPct": 61.82,
+    "islands": [
+      {
+        "slug": "f-nilandhoo",
+        "name": "F. Nilandhoo",
+        "voters": 58
+      },
+      {
+        "slug": "f-dharanboodhoo",
+        "name": "F. Dharanboodhoo",
+        "voters": 52
+      }
+    ]
+  },
+  {
+    "code": "M01",
+    "atollCode": "Dh",
+    "atollName": "Dhaalu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 392,
+    "male": 238,
+    "female": 154,
+    "femalePct": 39.29,
+    "youth": 207,
+    "youthPct": 52.81,
+    "islands": [
+      {
+        "slug": "dh-meedhoo",
+        "name": "Dh. Meedhoo",
+        "voters": 146
+      },
+      {
+        "slug": "dh-hulhudheli",
+        "name": "Dh. Hulhudheli",
+        "voters": 103
+      },
+      {
+        "slug": "dh-bandidhoo",
+        "name": "Dh. Bandidhoo",
+        "voters": 74
+      },
+      {
+        "slug": "dh-rinbudhoo",
+        "name": "Dh. Rinbudhoo",
+        "voters": 69
+      }
+    ]
+  },
+  {
+    "code": "M02",
+    "atollCode": "Dh",
+    "atollName": "Dhaalu",
+    "provinceCode": "MP",
+    "provinceName": "Medhu (Central Province)",
+    "voters": 421,
+    "male": 243,
+    "female": 178,
+    "femalePct": 42.28,
+    "youth": 201,
+    "youthPct": 47.74,
+    "islands": [
+      {
+        "slug": "dh-kudahuvadhoo",
+        "name": "Dh. Kudahuvadhoo",
+        "voters": 332
+      },
+      {
+        "slug": "dh-maaenboodhoo",
+        "name": "Dh. Maaenboodhoo",
+        "voters": 66
+      },
+      {
+        "slug": "dh-vaani",
+        "name": "Dh. Vaani",
+        "voters": 21
+      },
+      {
+        "slug": "dh-gemendhoo",
+        "name": "Dh. Gemendhoo",
+        "voters": 2
+      }
+    ]
+  },
+  {
+    "code": "N01",
+    "atollCode": "Th",
+    "atollName": "Thaa",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 611,
+    "male": 349,
+    "female": 262,
+    "femalePct": 42.88,
+    "youth": 286,
+    "youthPct": 46.81,
+    "islands": [
+      {
+        "slug": "th-vilufushi",
+        "name": "Th. Vilufushi",
+        "voters": 233
+      },
+      {
+        "slug": "th-madifushi",
+        "name": "Th. Madifushi",
+        "voters": 172
+      },
+      {
+        "slug": "th-dhiyamigili",
+        "name": "Th. Dhiyamigili",
+        "voters": 149
+      },
+      {
+        "slug": "th-buruni",
+        "name": "Th. Buruni",
+        "voters": 57
+      }
+    ]
+  },
+  {
+    "code": "N02",
+    "atollCode": "Th",
+    "atollName": "Thaa",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 689,
+    "male": 385,
+    "female": 304,
+    "femalePct": 44.12,
+    "youth": 344,
+    "youthPct": 49.93,
+    "islands": [
+      {
+        "slug": "th-thimarafushi",
+        "name": "Th. Thimarafushi",
+        "voters": 367
+      },
+      {
+        "slug": "th-guraidhoo",
+        "name": "Th. Guraidhoo",
+        "voters": 207
+      },
+      {
+        "slug": "th-gaadhiffushi",
+        "name": "Th. Gaadhiffushi",
+        "voters": 115
+      }
+    ]
+  },
+  {
+    "code": "N03",
+    "atollCode": "Th",
+    "atollName": "Thaa",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 811,
+    "male": 471,
+    "female": 340,
+    "femalePct": 41.92,
+    "youth": 404,
+    "youthPct": 49.82,
+    "islands": [
+      {
+        "slug": "th-kinbidhoo",
+        "name": "Th. Kinbidhoo",
+        "voters": 291
+      },
+      {
+        "slug": "th-veymandoo",
+        "name": "Th. Veymandoo",
+        "voters": 132
+      },
+      {
+        "slug": "th-hirilandhoo",
+        "name": "Th. Hirilandhoo",
+        "voters": 122
+      },
+      {
+        "slug": "th-omadhoo",
+        "name": "Th. Omadhoo",
+        "voters": 120
+      },
+      {
+        "slug": "th-kandoodhoo",
+        "name": "Th. Kandoodhoo",
+        "voters": 118
+      },
+      {
+        "slug": "th-vandhoo",
+        "name": "Th. Vandhoo",
+        "voters": 28
+      }
+    ]
+  },
+  {
+    "code": "O01",
+    "atollCode": "L",
+    "atollName": "Laamu",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 497,
+    "male": 276,
+    "female": 221,
+    "femalePct": 44.47,
+    "youth": 245,
+    "youthPct": 49.3,
+    "islands": [
+      {
+        "slug": "l-isdhoo",
+        "name": "L. Isdhoo",
+        "voters": 366
+      },
+      {
+        "slug": "l-dhanbidhoo",
+        "name": "L. Dhanbidhoo",
+        "voters": 85
+      },
+      {
+        "slug": "l-maabaidhoo",
+        "name": "L. Maabaidhoo",
+        "voters": 46
+      }
+    ]
+  },
+  {
+    "code": "O02",
+    "atollCode": "L",
+    "atollName": "Laamu",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 744,
+    "male": 405,
+    "female": 339,
+    "femalePct": 45.56,
+    "youth": 433,
+    "youthPct": 58.2,
+    "islands": [
+      {
+        "slug": "l-gan",
+        "name": "L. Gan",
+        "voters": 722
+      },
+      {
+        "slug": "l-mundoo",
+        "name": "L. Mundoo",
+        "voters": 20
+      },
+      {
+        "slug": "l-kalhaidhoo",
+        "name": "L. Kalhaidhoo",
+        "voters": 2
+      }
+    ]
+  },
+  {
+    "code": "O03",
+    "atollCode": "L",
+    "atollName": "Laamu",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 469,
+    "male": 272,
+    "female": 197,
+    "femalePct": 42.0,
+    "youth": 236,
+    "youthPct": 50.32,
+    "islands": [
+      {
+        "slug": "l-fonadhoo",
+        "name": "L. Fonadhoo",
+        "voters": 207
+      },
+      {
+        "slug": "l-maamendhoo",
+        "name": "L. Maamendhoo",
+        "voters": 206
+      },
+      {
+        "slug": "l-gaadhoo",
+        "name": "L. Gaadhoo",
+        "voters": 56
+      }
+    ]
+  },
+  {
+    "code": "O04",
+    "atollCode": "L",
+    "atollName": "Laamu",
+    "provinceCode": "MEDP",
+    "provinceName": "Medhu-Dhekunu (South Central Province)",
+    "voters": 569,
+    "male": 331,
+    "female": 238,
+    "femalePct": 41.83,
+    "youth": 325,
+    "youthPct": 57.12,
+    "islands": [
+      {
+        "slug": "l-maavah",
+        "name": "L. Maavah",
+        "voters": 265
+      },
+      {
+        "slug": "l-hithadhoo",
+        "name": "L. Hithadhoo",
+        "voters": 237
+      },
+      {
+        "slug": "l-kunahandhoo",
+        "name": "L. Kunahandhoo",
+        "voters": 67
+      }
+    ]
+  },
+  {
+    "code": "P01",
+    "atollCode": "GA",
+    "atollName": "Gaafu Alifu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 1118,
+    "male": 612,
+    "female": 506,
+    "femalePct": 45.26,
+    "youth": 646,
+    "youthPct": 57.78,
+    "islands": [
+      {
+        "slug": "ga-vilingili",
+        "name": "GA. Vilingili",
+        "voters": 581
+      },
+      {
+        "slug": "ga-kolamaafushi",
+        "name": "GA. Kolamaafushi",
+        "voters": 536
+      },
+      {
+        "slug": "ga-kondey",
+        "name": "GA. Kondey",
+        "voters": 1
+      }
+    ]
+  },
+  {
+    "code": "P02",
+    "atollCode": "GA",
+    "atollName": "Gaafu Alifu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 664,
+    "male": 376,
+    "female": 288,
+    "femalePct": 43.37,
+    "youth": 347,
+    "youthPct": 52.26,
+    "islands": [
+      {
+        "slug": "ga-dhaandhoo",
+        "name": "GA. Dhaandhoo",
+        "voters": 339
+      },
+      {
+        "slug": "ga-maamendhoo",
+        "name": "GA. Maamendhoo",
+        "voters": 195
+      },
+      {
+        "slug": "ga-nilandhoo",
+        "name": "GA. Nilandhoo",
+        "voters": 130
+      }
+    ]
+  },
+  {
+    "code": "P03",
+    "atollCode": "GA",
+    "atollName": "Gaafu Alifu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 594,
+    "male": 328,
+    "female": 266,
+    "femalePct": 44.78,
+    "youth": 374,
+    "youthPct": 62.96,
+    "islands": [
+      {
+        "slug": "ga-dhevvadhoo",
+        "name": "GA. Dhevvadhoo",
+        "voters": 320
+      },
+      {
+        "slug": "ga-gemanafushi",
+        "name": "GA. Gemanafushi",
+        "voters": 146
+      },
+      {
+        "slug": "ga-kanduhulhudhoo",
+        "name": "GA. Kanduhulhudhoo",
+        "voters": 71
+      },
+      {
+        "slug": "ga-kondey",
+        "name": "GA. Kondey",
+        "voters": 52
+      },
+      {
+        "slug": "ga-dhiyadhoo",
+        "name": "GA. Dhiyadhoo",
+        "voters": 5
+      }
+    ]
+  },
+  {
+    "code": "Q01",
+    "atollCode": "GDh",
+    "atollName": "Gaafu Dhaalu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 1059,
+    "male": 613,
+    "female": 446,
+    "femalePct": 42.12,
+    "youth": 468,
+    "youthPct": 44.19,
+    "islands": [
+      {
+        "slug": "gdh-thinadhoo",
+        "name": "GDh. Thinadhoo",
+        "voters": 1059
+      }
+    ]
+  },
+  {
+    "code": "Q02",
+    "atollCode": "GDh",
+    "atollName": "Gaafu Dhaalu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 1086,
+    "male": 604,
+    "female": 482,
+    "femalePct": 44.38,
+    "youth": 576,
+    "youthPct": 53.04,
+    "islands": [
+      {
+        "slug": "gdh-thinadhoo",
+        "name": "GDh. Thinadhoo",
+        "voters": 367
+      },
+      {
+        "slug": "gdh-hoandedhdhoo",
+        "name": "GDh. Hoandedhdhoo",
+        "voters": 267
+      },
+      {
+        "slug": "gdh-madaveli",
+        "name": "GDh. Madaveli",
+        "voters": 251
+      },
+      {
+        "slug": "gdh-nadellaa",
+        "name": "GDh. Nadellaa",
+        "voters": 201
+      }
+    ]
+  },
+  {
+    "code": "Q03",
+    "atollCode": "GDh",
+    "atollName": "Gaafu Dhaalu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 755,
+    "male": 395,
+    "female": 360,
+    "femalePct": 47.68,
+    "youth": 331,
+    "youthPct": 43.84,
+    "islands": [
+      {
+        "slug": "gdh-faresmaathodaa",
+        "name": "GDh. Faresmaathodaa",
+        "voters": 295
+      },
+      {
+        "slug": "gdh-fiyoaree",
+        "name": "GDh. Fiyoaree",
+        "voters": 256
+      },
+      {
+        "slug": "gdh-rathafandhoo",
+        "name": "GDh. Rathafandhoo",
+        "voters": 203
+      },
+      {
+        "slug": "l-maamendhoo",
+        "name": "L. Maamendhoo",
+        "voters": 1
+      }
+    ]
+  },
+  {
+    "code": "Q04",
+    "atollCode": "GDh",
+    "atollName": "Gaafu Dhaalu",
+    "provinceCode": "MADP",
+    "provinceName": "Mathi-Dhekunu (Upper South Province)",
+    "voters": 1028,
+    "male": 540,
+    "female": 488,
+    "femalePct": 47.47,
+    "youth": 499,
+    "youthPct": 48.54,
+    "islands": [
+      {
+        "slug": "gdh-gadhdhoo",
+        "name": "GDh. Gadhdhoo",
+        "voters": 740
+      },
+      {
+        "slug": "gdh-vaadhoo",
+        "name": "GDh. Vaadhoo",
+        "voters": 288
+      }
+    ]
+  },
+  {
+    "code": "R01",
+    "atollCode": "Gn",
+    "atollName": "Gnaviyani",
+    "provinceCode": "DP",
+    "provinceName": "Dhekunu / Fuvahmulah",
+    "voters": 733,
+    "male": 406,
+    "female": 327,
+    "femalePct": 44.61,
+    "youth": 406,
+    "youthPct": 55.39,
+    "islands": [
+      {
+        "slug": "gn-fuvahmulah",
+        "name": "Gn. Fuvahmulah",
+        "voters": 733
+      }
+    ]
+  },
+  {
+    "code": "R02",
+    "atollCode": "Gn",
+    "atollName": "Gnaviyani",
+    "provinceCode": "DP",
+    "provinceName": "Dhekunu / Fuvahmulah",
+    "voters": 672,
+    "male": 372,
+    "female": 300,
+    "femalePct": 44.64,
+    "youth": 341,
+    "youthPct": 50.74,
+    "islands": [
+      {
+        "slug": "gn-fuvahmulah",
+        "name": "Gn. Fuvahmulah",
+        "voters": 672
+      }
+    ]
+  },
+  {
+    "code": "R03",
+    "atollCode": "Gn",
+    "atollName": "Gnaviyani",
+    "provinceCode": "DP",
+    "provinceName": "Dhekunu / Fuvahmulah",
+    "voters": 525,
+    "male": 301,
+    "female": 224,
+    "femalePct": 42.67,
+    "youth": 265,
+    "youthPct": 50.48,
+    "islands": [
+      {
+        "slug": "gn-fuvahmulah",
+        "name": "Gn. Fuvahmulah",
+        "voters": 525
+      }
+    ]
+  },
+  {
+    "code": "S01",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 850,
+    "male": 467,
+    "female": 383,
+    "femalePct": 45.06,
+    "youth": 316,
+    "youthPct": 37.18,
+    "islands": [
+      {
+        "slug": "s-hulhudhoo",
+        "name": "S. Hulhudhoo",
+        "voters": 517
+      },
+      {
+        "slug": "s-meedhoo",
+        "name": "S. Meedhoo",
+        "voters": 333
+      }
+    ]
+  },
+  {
+    "code": "S02",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 961,
+    "male": 495,
+    "female": 466,
+    "femalePct": 48.49,
+    "youth": 425,
+    "youthPct": 44.22,
+    "islands": [
+      {
+        "slug": "s-feydhoo",
+        "name": "S. Feydhoo",
+        "voters": 961
+      }
+    ]
+  },
+  {
+    "code": "S03",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 1148,
+    "male": 643,
+    "female": 505,
+    "femalePct": 43.99,
+    "youth": 512,
+    "youthPct": 44.6,
+    "islands": [
+      {
+        "slug": "s-maradhoo",
+        "name": "S. Maradhoo",
+        "voters": 752
+      },
+      {
+        "slug": "s-maradhoo-feydhoo",
+        "name": "S. Maradhoo-Feydhoo",
+        "voters": 396
+      }
+    ]
+  },
+  {
+    "code": "S04",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 773,
+    "male": 420,
+    "female": 353,
+    "femalePct": 45.67,
+    "youth": 299,
+    "youthPct": 38.68,
+    "islands": [
+      {
+        "slug": "s-hithadhoo",
+        "name": "S. Hithadhoo",
+        "voters": 773
+      }
+    ]
+  },
+  {
+    "code": "S05",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 745,
+    "male": 415,
+    "female": 330,
+    "femalePct": 44.3,
+    "youth": 290,
+    "youthPct": 38.93,
+    "islands": [
+      {
+        "slug": "s-hithadhoo",
+        "name": "S. Hithadhoo",
+        "voters": 745
+      }
+    ]
+  },
+  {
+    "code": "S06",
+    "atollCode": "S",
+    "atollName": "Seenu",
+    "provinceCode": "AC",
+    "provinceName": "Addu City Administration",
+    "voters": 728,
+    "male": 397,
+    "female": 331,
+    "femalePct": 45.47,
+    "youth": 296,
+    "youthPct": 40.66,
+    "islands": [
+      {
+        "slug": "s-hithadhoo",
+        "name": "S. Hithadhoo",
+        "voters": 728
+      }
+    ]
+  },
+  {
+    "code": "T01",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 551,
+    "male": 362,
+    "female": 189,
+    "femalePct": 34.3,
+    "youth": 190,
+    "youthPct": 34.48,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 551
+      }
+    ]
+  },
+  {
+    "code": "T02",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 499,
+    "male": 333,
+    "female": 166,
+    "femalePct": 33.27,
+    "youth": 168,
+    "youthPct": 33.67,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 499
+      }
+    ]
+  },
+  {
+    "code": "T03",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 625,
+    "male": 399,
+    "female": 226,
+    "femalePct": 36.16,
+    "youth": 259,
+    "youthPct": 41.44,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 625
+      }
+    ]
+  },
+  {
+    "code": "T04",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 676,
+    "male": 437,
+    "female": 239,
+    "femalePct": 35.36,
+    "youth": 199,
+    "youthPct": 29.44,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 676
+      }
+    ]
+  },
+  {
+    "code": "T05",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 573,
+    "male": 378,
+    "female": 195,
+    "femalePct": 34.03,
+    "youth": 177,
+    "youthPct": 30.89,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 573
+      }
+    ]
+  },
+  {
+    "code": "T06",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 555,
+    "male": 375,
+    "female": 180,
+    "femalePct": 32.43,
+    "youth": 220,
+    "youthPct": 39.64,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 555
+      }
+    ]
+  },
+  {
+    "code": "T07",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 575,
+    "male": 367,
+    "female": 208,
+    "femalePct": 36.17,
+    "youth": 224,
+    "youthPct": 38.96,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 575
+      }
+    ]
+  },
+  {
+    "code": "T08",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 644,
+    "male": 428,
+    "female": 216,
+    "femalePct": 33.54,
+    "youth": 225,
+    "youthPct": 34.94,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 644
+      }
+    ]
+  },
+  {
+    "code": "T09",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 672,
+    "male": 447,
+    "female": 225,
+    "femalePct": 33.48,
+    "youth": 253,
+    "youthPct": 37.65,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 672
+      }
+    ]
+  },
+  {
+    "code": "T10",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 603,
+    "male": 370,
+    "female": 233,
+    "femalePct": 38.64,
+    "youth": 220,
+    "youthPct": 36.48,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 603
+      }
+    ]
+  },
+  {
+    "code": "T11",
+    "atollCode": "K",
+    "atollName": "Kaafu",
+    "provinceCode": "MC",
+    "provinceName": "Malé City Administration",
+    "voters": 574,
+    "male": 359,
+    "female": 215,
+    "femalePct": 37.46,
+    "youth": 264,
+    "youthPct": 45.99,
+    "islands": [
+      {
+        "slug": "k-male-city",
+        "name": "Malé City",
+        "voters": 574
+      }
+    ]
+  },
+  {
+    "code": "U01",
+    "atollCode": "AA",
+    "atollName": "Alifu Alifu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 603,
+    "male": 345,
+    "female": 258,
+    "femalePct": 42.79,
+    "youth": 364,
+    "youthPct": 60.36,
+    "islands": [
+      {
+        "slug": "aa-maalhos",
+        "name": "AA. Maalhos",
+        "voters": 175
+      },
+      {
+        "slug": "aa-mathiveri",
+        "name": "AA. Mathiveri",
+        "voters": 138
+      },
+      {
+        "slug": "aa-himandhoo",
+        "name": "AA. Himandhoo",
+        "voters": 110
+      },
+      {
+        "slug": "aa-feridhoo",
+        "name": "AA. Feridhoo",
+        "voters": 98
+      },
+      {
+        "slug": "aa-bodufolhudhoo",
+        "name": "AA. Bodufolhudhoo",
+        "voters": 82
+      }
+    ]
+  },
+  {
+    "code": "U02",
+    "atollCode": "AA",
+    "atollName": "Alifu Alifu",
+    "provinceCode": "MEUP",
+    "provinceName": "Medhu-Uthuru (North Central Province)",
+    "voters": 669,
+    "male": 395,
+    "female": 274,
+    "femalePct": 40.96,
+    "youth": 391,
+    "youthPct": 58.45,
+    "islands": [
+      {
+        "slug": "aa-thoddoo",
+        "name": "AA. Thoddoo",
+        "voters": 326
+      },
+      {
+        "slug": "aa-ukulhas",
+        "name": "AA. Ukulhas",
+        "voters": 217
+      },
+      {
+        "slug": "aa-rasdhoo",
+        "name": "AA. Rasdhoo",
+        "voters": 126
+      }
+    ]
+  }
+]
